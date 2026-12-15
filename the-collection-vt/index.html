@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Collection · White River Junction, Vermont</title>
+<meta name="description" content="Clothing and accessories on South Main Street in White River Junction, Vermont. Opened in 2017 by Nissa Cullen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cobalt:#2438a8;
+    --marigold:#f4a81d;
+    --rose:#e7a3a6;
+    --moss:#56704a;
+    --white:#ffffff;
+    --ink:#161616;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Instrument Sans",system-ui,sans-serif;font-size:1.06rem;line-height:1.6;color:var(--ink);background:var(--white)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--marigold);outline-offset:3px}
+  .preview{background:var(--ink);color:#e6e6e6;font-size:.85rem;text-align:center;padding:.5rem 1rem}
+  .preview strong{color:#fff}
+
+  header{display:flex;justify-content:space-between;align-items:center;padding:1.2rem clamp(1rem,5vw,4rem);border-bottom:2px solid var(--ink)}
+  .logo{font-family:"Instrument Serif",serif;font-size:1.9rem;text-decoration:none;line-height:1}
+  header nav a{margin-left:1.4rem;text-decoration:none;font-weight:500}
+
+  .hero{padding:clamp(2rem,5vw,4rem) clamp(1rem,5vw,4rem) 0;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:end}
+  .hero h1{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(3.4rem,9vw,8rem);line-height:.9;margin:0 0 1.4rem;letter-spacing:-.02em}
+  .hero h1 i{color:var(--cobalt)}
+  .hero p{font-size:1.2rem;max-width:32ch;margin:0 0 1.8rem}
+  .btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:.9rem 1.5rem;margin:0 .5rem .5rem 0}
+  .btn.alt{background:var(--marigold);color:var(--ink)}
+  .copy{padding-bottom:clamp(2rem,5vw,4rem)}
+
+  /* the rail: garments swing once as the page loads */
+  .rail{width:100%;max-width:560px;justify-self:end;display:block}
+  @media (prefers-reduced-motion:no-preference){
+    .rail .g{transform-box:fill-box;transform-origin:50% 0;animation:swing 1.8s ease-out both}
+    .rail .g:nth-of-type(2){animation-delay:.1s}.rail .g:nth-of-type(3){animation-delay:.2s}
+    .rail .g:nth-of-type(4){animation-delay:.3s}.rail .g:nth-of-type(5){animation-delay:.4s}
+  }
+  @keyframes swing{0%{transform:rotate(9deg)}30%{transform:rotate(-6deg)}55%{transform:rotate(3deg)}80%{transform:rotate(-1deg)}100%{transform:none}}
+
+  .ticker{background:var(--cobalt);color:#fff;padding:1rem clamp(1rem,5vw,4rem);font-family:"Instrument Serif",serif;font-size:1.6rem;display:flex;gap:2.5rem;flex-wrap:wrap;justify-content:center}
+  .ticker span:nth-child(2n){font-style:italic;color:var(--marigold)}
+
+  section{padding:clamp(3.5rem,8vw,6rem) clamp(1rem,5vw,4rem)}
+  .wrap{max-width:1100px;margin:0 auto}
+  h2{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(2.4rem,5vw,3.8rem);line-height:1;margin:0 0 1.2rem}
+
+  .story .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:3rem}
+  .story p{max-width:56ch}
+  .year{font-family:"Instrument Serif",serif;font-size:clamp(6rem,16vw,12rem);line-height:.8;color:var(--rose)}
+
+  .racks{background:#f5f3ef}
+  .cats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2rem}
+  .cat{background:#fff;padding:1.6rem;border:2px solid var(--ink)}
+  .cat svg{width:100%;height:120px;display:block;margin-bottom:1rem}
+  .cat h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:1.8rem;margin:0 0 .3rem}
+  .cat p{margin:0}
+
+  .visit .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem}
+  .visit dl{display:grid;grid-template-columns:auto 1fr;gap:.8rem 1.4rem;margin:0}
+  .visit dt{font-weight:600}
+  .visit dd{margin:0}
+  .map{border:2px solid var(--ink);min-height:320px}
+  .map iframe{width:100%;min-height:320px;height:100%;border:0;display:block}
+
+  footer{background:var(--ink);color:#cfcfcf;text-align:center;font-size:.9rem;padding:2rem 1rem}
+  footer b{color:#fff}
+  @media (max-width:880px){
+    .hero,.story .wrap,.visit .wrap{grid-template-columns:1fr}
+    .cats{grid-template-columns:1fr}
+    header nav{display:none}
+    .rail{justify-self:center}
+  }
+</style>
+</head>
+<body>
+<div class="preview" role="note">This is a free concept preview made by <strong>Brendan McBain</strong>. It is not the official website of The Collection.</div>
+
+<header>
+  <a class="logo" href="#">The Collection</a>
+  <nav aria-label="Main"><a href="#story">Story</a><a href="#shop">Shop</a><a href="#visit">Visit</a></nav>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title" style="padding-bottom:0">
+  <div class="copy">
+    <h1 id="hero-title">Good clothes, <i>found</i> in the Junction.</h1>
+    <p>A clothing and accessories shop on South Main Street in White River Junction, Vermont.</p>
+    <a class="btn" href="#visit">Come by the shop</a>
+    <a class="btn alt" href="#story">Our story</a>
+  </div>
+  <svg class="rail" viewBox="0 0 560 360" role="img" aria-label="Illustration of colourful clothes hanging on a rail">
+    <rect x="10" y="30" width="540" height="8" rx="4" fill="#161616"/>
+    <rect x="20" y="30" width="8" height="330" fill="#161616"/><rect x="532" y="30" width="8" height="330" fill="#161616"/>
+    <g class="g"><path d="M80 34 q0 -14 10 -14" stroke="#161616" stroke-width="3" fill="none"/><path d="M60 50 L90 40 L120 50 L132 90 L118 94 L116 230 L64 230 L62 94 L48 90Z" fill="#2438a8"/></g>
+    <g class="g"><path d="M180 34 q0 -14 10 -14" stroke="#161616" stroke-width="3" fill="none"/><path d="M150 50 L190 40 L230 50 L250 300 L130 300Z" fill="#f4a81d"/></g>
+    <g class="g"><path d="M290 34 q0 -14 10 -14" stroke="#161616" stroke-width="3" fill="none"/><path d="M262 50 L300 40 L338 50 L352 110 L336 114 L334 250 L266 250 L264 114 L248 110Z" fill="#e7a3a6"/><path d="M300 40 v210" stroke="#fff" stroke-width="2"/></g>
+    <g class="g"><path d="M395 34 q0 -14 10 -14" stroke="#161616" stroke-width="3" fill="none"/><path d="M370 50 L400 40 L430 50 L440 190 L360 190Z" fill="#56704a"/></g>
+    <g class="g"><path d="M480 34 q0 -14 10 -14" stroke="#161616" stroke-width="3" fill="none"/><path d="M462 50 L490 42 L518 50 L522 160 L458 160Z" fill="#161616"/><circle cx="490" cy="80" r="5" fill="#f4a81d"/><circle cx="490" cy="105" r="5" fill="#f4a81d"/></g>
+  </svg>
+</section>
+
+<div class="ticker" aria-hidden="true"><span>Clothing</span><span>Accessories</span><span>Main Street</span><span>since 2017</span></div>
+
+<section id="story" class="story" aria-labelledby="story-title">
+  <div class="wrap">
+    <div class="year" aria-hidden="true">2017</div>
+    <div>
+      <h2 id="story-title">A shop with a point of view</h2>
+      <p>Nissa Cullen opened The Collection in 2017 as a local clothing and accessories store, inspired by her love of thrift shopping.</p>
+    </div>
+  </div>
+</section>
+
+<section id="shop" class="racks" aria-labelledby="shop-title">
+  <div class="wrap">
+    <h2 id="shop-title">On the racks</h2>
+    <p>Stock changes all the time, so the best way to see what's in is to come by.</p>
+    <div class="cats">
+      <div class="cat">
+        <svg viewBox="0 0 200 120" aria-hidden="true"><path d="M70 20 L100 10 L130 20 L145 50 L132 54 L130 110 L70 110 L68 54 L55 50Z" fill="#2438a8"/></svg>
+        <h3>Clothing</h3><p>Pieces for everyday and for going out.</p>
+      </div>
+      <div class="cat">
+        <svg viewBox="0 0 200 120" aria-hidden="true"><path d="M60 50 h80 l-8 60 h-64z" fill="#f4a81d"/><path d="M80 50 q20 -40 40 0" stroke="#161616" stroke-width="5" fill="none"/></svg>
+        <h3>Accessories</h3><p>The finishing touches for an outfit.</p>
+      </div>
+      <div class="cat">
+        <svg viewBox="0 0 200 120" aria-hidden="true"><circle cx="100" cy="60" r="44" fill="#e7a3a6"/><path d="M80 60 l14 14 l28 -30" stroke="#161616" stroke-width="6" fill="none" stroke-linecap="round"/></svg>
+        <h3>The find</h3><p>The piece you didn't know you were looking for.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="visit" aria-labelledby="visit-title">
+  <div class="wrap">
+    <div>
+      <h2 id="visit-title">Visit</h2>
+      <dl>
+        <dt>Where</dt><dd>25 South Main Street<br>White River Junction, VT 05001</dd>
+        <dt>Email</dt><dd><a href="mailto:thecollectionvt@gmail.com">thecollectionvt@gmail.com</a></dd>
+        <dt>Hours</dt><dd>Email or stop by for this week's hours.</dd>
+      </dl>
+    </div>
+    <div class="map">
+      <iframe title="Map to The Collection" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-72.3249%2C43.6452%2C-72.3129%2C43.6512&amp;layer=mapnik&amp;marker=43.6482%2C-72.3189"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><b>The Collection</b> · 25 South Main Street, White River Junction, Vermont</p>
+  <p>Concept preview by Brendan McBain. Not affiliated with or endorsed by The Collection.</p>
+</footer>
+</body>
+</html>

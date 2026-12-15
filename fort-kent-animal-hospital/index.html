@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Fort Kent Animal Hospital · Fort Kent, Maine</title>
+<meta name="description" content="Medical and surgical care for dogs and cats in Fort Kent, Maine. 402 Frenchville Road. Call 207-834-5077.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --spruce:#1d4a3f;
+    --spruce-soft:#2f6a5b;
+    --birch:#f6f7f2;
+    --fur:#e2a65a;       /* warm coat colour */
+    --mist:#dfeae6;
+    --ink:#1f2a27;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Lexend",system-ui,sans-serif;font-weight:300;font-size:1.06rem;line-height:1.65;color:var(--ink);background:var(--birch)}
+  a{color:inherit}
+  b,strong,h1,h2,h3{font-weight:600}
+  :focus-visible{outline:3px solid var(--fur);outline-offset:3px}
+  .preview{background:var(--ink);color:#e5e5e5;font-size:.85rem;text-align:center;padding:.5rem 1rem}
+  .preview strong{color:#fff}
+
+  header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem clamp(1rem,5vw,4rem);background:#fff;border-bottom:1px solid #e3e6df}
+  .logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:600;color:var(--spruce)}
+  .logo svg{width:34px;height:34px}
+  .head-call{background:var(--spruce);color:#fff;text-decoration:none;font-weight:600;padding:.6rem 1.1rem;border-radius:10px;white-space:nowrap}
+
+  .hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2rem;max-width:1180px;margin:0 auto;padding:clamp(2.5rem,7vw,5.5rem) clamp(1rem,5vw,4rem)}
+  .hero h1{font-size:clamp(2.4rem,5.6vw,4.4rem);line-height:1.05;margin:0 0 1.2rem;color:var(--spruce);letter-spacing:-.01em}
+  .hero p{font-size:1.2rem;max-width:36ch;margin:0 0 1.8rem}
+  .btn{display:inline-block;background:var(--fur);color:var(--ink);font-weight:600;text-decoration:none;padding:.9rem 1.4rem;border-radius:12px;margin:0 .6rem .6rem 0}
+  .btn.quiet{background:transparent;box-shadow:inset 0 0 0 2px var(--spruce);color:var(--spruce)}
+  .pets{width:100%;max-width:500px;justify-self:center}
+
+  .strip{background:var(--spruce);color:var(--birch)}
+  .strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+  .strip div.item{padding:1.6rem 1.4rem;border-left:1px solid rgba(255,255,255,.2)}
+  .strip div.item:first-child{border-left:0}
+  .strip b{display:block;font-size:1.1rem;color:#fff}
+  .strip a{color:var(--fur);font-weight:600}
+
+  section{padding:clamp(3.5rem,8vw,6rem) clamp(1rem,5vw,4rem)}
+  .wrap{max-width:1100px;margin:0 auto}
+  h2{font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.15;margin:0 0 1.2rem;color:var(--spruce)}
+
+  .care .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+  .care p{max-width:52ch}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+  .tile{background:#fff;border-radius:18px;padding:1.5rem;border:1px solid #e3e6df}
+  .tile svg{width:56px;height:56px}
+  .tile h3{margin:.6rem 0 .3rem;color:var(--spruce)}
+  .tile p{margin:0;font-size:.98rem}
+
+  .visit{background:var(--mist)}
+  .visit .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem}
+  .steps{list-style:none;padding:0;margin:0;counter-reset:s}
+  .steps li{counter-increment:s;display:grid;grid-template-columns:2.4rem 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid #c6d6d0}
+  .steps li:before{content:counter(s);width:2.2rem;height:2.2rem;border-radius:50%;background:var(--spruce);color:#fff;display:grid;place-items:center;font-weight:600}
+  .steps b{display:block}
+
+  .contact .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem}
+  .info dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.8rem 1.4rem}
+  .info dt{font-weight:600;color:var(--spruce)}
+  .info dd{margin:0}
+  .map{border-radius:18px;overflow:hidden;border:1px solid #cfd7d2;min-height:320px}
+  .map iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+
+  footer{background:var(--ink);color:#c5ccc9;font-size:.9rem;text-align:center;padding:2rem 1rem}
+  footer b{color:#fff}
+  @media (max-width:860px){
+    .hero,.care .wrap,.visit .wrap,.contact .wrap{grid-template-columns:1fr}
+    .strip .wrap{grid-template-columns:1fr}
+    .strip div.item{border-left:0;border-top:1px solid rgba(255,255,255,.2)}
+    .pets{max-width:340px;order:-1}
+  }
+  @media (max-width:520px){.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="preview" role="note">This is a free concept preview made by <strong>Brendan McBain</strong>. It is not the official website of Fort Kent Animal Hospital.</div>
+
+<header>
+  <a class="logo" href="#">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1d4a3f"/><g fill="#e2a65a"><ellipse cx="20" cy="25" rx="7" ry="6"/><circle cx="12" cy="17" r="3"/><circle cx="17" cy="12" r="3"/><circle cx="23" cy="12" r="3"/><circle cx="28" cy="17" r="3"/></g></svg>
+    Fort Kent Animal Hospital
+  </a>
+  <a class="head-call" href="tel:+12078345077">207-834-5077</a>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div>
+    <h1 id="hero-title">Care for the dogs and cats of the St. John Valley.</h1>
+    <p>Medical and surgical care for your pets, right on Frenchville Road in Fort Kent.</p>
+    <a class="btn" href="tel:+12078345077">Call for an appointment</a>
+    <a class="btn quiet" href="#visit">Your first visit</a>
+  </div>
+  <svg class="pets" viewBox="0 0 500 380" role="img" aria-label="Illustration of a dog and a cat sitting side by side">
+    <ellipse cx="250" cy="350" rx="210" ry="18" fill="#dfeae6"/>
+    <!-- dog -->
+    <path d="M120 340 C105 260 120 200 170 185 C220 200 235 260 220 340Z" fill="#e2a65a"/>
+    <circle cx="170" cy="150" r="58" fill="#e2a65a"/>
+    <path d="M118 120 C90 130 92 200 112 205 C122 180 125 150 130 130Z" fill="#b77a35"/>
+    <path d="M222 120 C250 130 248 200 228 205 C218 180 215 150 210 130Z" fill="#b77a35"/>
+    <ellipse cx="170" cy="175" rx="28" ry="20" fill="#f3d3a5"/>
+    <ellipse cx="170" cy="164" rx="10" ry="7" fill="#1f2a27"/>
+    <circle cx="150" cy="140" r="6" fill="#1f2a27"/><circle cx="190" cy="140" r="6" fill="#1f2a27"/>
+    <path d="M160 186 q10 8 20 0" stroke="#1f2a27" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M150 228 h40 v10 h-40z" fill="#1d4a3f"/><circle cx="170" cy="246" r="8" fill="#f6f7f2"/>
+    <!-- cat -->
+    <path d="M300 340 C290 280 300 230 340 220 C380 230 392 280 380 340Z" fill="#5c6b66"/>
+    <path d="M380 330 C430 330 440 290 420 270" stroke="#5c6b66" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <circle cx="340" cy="190" r="44" fill="#5c6b66"/>
+    <path d="M304 168 L300 120 L330 152Z M376 168 L380 120 L350 152Z" fill="#5c6b66"/>
+    <path d="M308 160 L306 133 L324 152Z M372 160 L374 133 L356 152Z" fill="#e7b9b0"/>
+    <ellipse cx="325" cy="188" rx="6" ry="8" fill="#e2e86a"/><ellipse cx="355" cy="188" rx="6" ry="8" fill="#e2e86a"/>
+    <ellipse cx="325" cy="188" rx="2" ry="6" fill="#1f2a27"/><ellipse cx="355" cy="188" rx="2" ry="6" fill="#1f2a27"/>
+    <path d="M336 204 h8 l-4 5z" fill="#e7b9b0"/>
+    <path d="M300 206 h-26 M300 212 h-24 M380 206 h26 M380 212 h24" stroke="#f6f7f2" stroke-width="2"/>
+  </svg>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="item"><b>Call</b><a href="tel:+12078345077">207-834-5077</a></div>
+    <div class="item"><b>Visit</b>402 Frenchville Road, Fort Kent</div>
+    <div class="item"><b>Hours</b>Weekdays. Call to confirm today's hours.</div>
+  </div>
+</div>
+
+<section class="care" aria-labelledby="care-title">
+  <div class="wrap">
+    <div>
+      <h2 id="care-title">What we do</h2>
+      <p>Fort Kent Animal Hospital provides medical and surgical care for dogs and cats. If your pet needs a check-up, has a problem you're worried about, or needs a procedure, call the front desk and the team will help you set up the right visit.</p>
+    </div>
+    <div class="two">
+      <div class="tile">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#dfeae6"/><path d="M18 22v8a10 10 0 0 0 20 0v-8" stroke="#1d4a3f" stroke-width="3" fill="none"/><circle cx="38" cy="38" r="4" fill="#e2a65a"/><path d="M28 40v4a6 6 0 0 0 10-2" stroke="#1d4a3f" stroke-width="3" fill="none"/></svg>
+        <h3>Medical care</h3>
+        <p>Exams and care when your dog or cat isn't feeling right.</p>
+      </div>
+      <div class="tile">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#dfeae6"/><path d="M16 40 L36 20" stroke="#1d4a3f" stroke-width="4" stroke-linecap="round"/><path d="M36 20 l6 -6" stroke="#e2a65a" stroke-width="4" stroke-linecap="round"/><path d="M20 22 h10 M25 17 v10" stroke="#e2a65a" stroke-width="3" stroke-linecap="round"/></svg>
+        <h3>Surgical care</h3>
+        <p>Surgery for dogs and cats, here in Fort Kent.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="visit" aria-labelledby="visit-title">
+  <div class="wrap">
+    <div>
+      <h2 id="visit-title">Your first visit</h2>
+      <ol class="steps">
+        <li><div><b>Call ahead</b>Ring 207-834-5077 to book. Let us know if your pet is new to the practice.</div></li>
+        <li><div><b>Bring past records</b>Vaccination history and any notes from a previous vet help a lot.</div></li>
+        <li><div><b>Travel safely</b>Cats in a carrier, dogs on a leash. It keeps everyone calm in the waiting room.</div></li>
+      </ol>
+    </div>
+    <div>
+      <h2>Records and referrals</h2>
+      <p>Other clinics can fax records to <b>207-834-2062</b>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div class="info">
+      <h2 id="contact-title">Find us</h2>
+      <dl>
+        <dt>Address</dt><dd>402 Frenchville Road<br>Fort Kent, ME 04743</dd>
+        <dt>Phone</dt><dd><a href="tel:+12078345077">207-834-5077</a></dd>
+        <dt>Fax</dt><dd>207-834-2062</dd>
+        <dt>Email</dt><dd><a href="mailto:animalhosp402@outlook.com">animalhosp402@outlook.com</a></dd>
+        <dt>Hours</dt><dd>Weekdays. Please call to confirm.</dd>
+      </dl>
+    </div>
+    <div class="map">
+      <iframe title="Map to Fort Kent Animal Hospital" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-68.5906%2C47.2737%2C-68.5726%2C47.2817&amp;layer=mapnik&amp;marker=47.2777%2C-68.5816"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><b>Fort Kent Animal Hospital</b> · 402 Frenchville Road, Fort Kent, Maine · <a href="tel:+12078345077">207-834-5077</a></p>
+  <p>Concept preview by Brendan McBain. Not affiliated with or endorsed by Fort Kent Animal Hospital.</p>
+</footer>
+</body>
+</html>

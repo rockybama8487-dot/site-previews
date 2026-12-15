@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Corning Meat Processing Services · Corning, Iowa</title>
+<meta name="description" content="Meat processing on Davis Avenue in Corning, Iowa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500;800&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --barn:#8c2f23;
+    --barn-dk:#5f1f17;
+    --butcher:#fdfbf6;
+    --paper:#efe6d6;   /* butcher paper */
+    --twine:#b98d58;
+    --ink:#231b17;
+    --field:#4f6b3a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Mulish",system-ui,sans-serif;font-size:1.07rem;line-height:1.65;color:var(--ink);background:var(--butcher)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--twine);outline-offset:3px}
+  h1,h2,h3,.logo{font-family:"Roboto Slab",Georgia,serif}
+  .preview{background:var(--ink);color:#e4dcd3;font-size:.85rem;text-align:center;padding:.5rem 1rem}
+  .preview strong{color:#fff}
+
+  header{display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,5vw,4rem);border-bottom:4px double var(--barn)}
+  .logo{font-weight:800;font-size:1.25rem;text-decoration:none;color:var(--barn-dk)}
+  .tel{font-weight:800;text-decoration:none;color:var(--barn)}
+
+  .hero{padding:4rem clamp(1rem,5vw,4rem);background:
+      repeating-linear-gradient(90deg,transparent 0 46px,rgba(0,0,0,.035) 46px 48px),var(--paper)}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;max-width:1120px;margin:0 auto}
+  .stamp{display:inline-block;border:3px solid var(--barn);color:var(--barn);font:800 .9rem "Roboto Slab",serif;letter-spacing:.14em;text-transform:uppercase;padding:.35rem .8rem;transform:rotate(-3deg);margin-bottom:1.2rem}
+  .hero h1{font-size:clamp(2.4rem,5.4vw,4rem);line-height:1.05;margin:0 0 1rem;font-weight:800;color:var(--barn-dk)}
+  .hero p{max-width:32rem;margin:0 0 1.6rem;font-size:1.12rem}
+  .btn{display:inline-block;font-weight:800;text-decoration:none;padding:.85rem 1.5rem;border-radius:4px;background:var(--barn);color:#fff;margin:0 .5rem .6rem 0}
+  .btn.ghost{background:transparent;color:var(--barn-dk);box-shadow:inset 0 0 0 2px var(--barn-dk)}
+  .package{width:100%;max-width:360px;height:auto;display:block;margin:0 auto}
+
+  section{padding:4.5rem clamp(1rem,5vw,4rem)}
+  .wrap{max-width:1100px;margin:0 auto}
+  h2{font-size:clamp(1.9rem,4vw,2.7rem);margin:0 0 .5rem;color:var(--barn-dk);line-height:1.15}
+  .lede{max-width:42rem;margin:0 0 2rem}
+
+  /* cuts chart */
+  .cuts-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:2rem;align-items:center}
+  .steer{width:100%;height:auto}
+  .steer path.cut{fill:#e9d6c3;stroke:var(--barn-dk);stroke-width:2;cursor:pointer;transition:fill .2s}
+  .steer path.cut:hover,.steer path.cut:focus{fill:#f2c6b3;outline:none}
+  .steer path.cut.on{fill:#d9826f}
+  .steer text{font:800 12px "Mulish",sans-serif;fill:var(--ink);pointer-events:none}
+  .card{background:var(--paper);border-radius:8px;padding:1.6rem;border:2px dashed var(--twine)}
+  .card h3{margin:0 0 .4rem;font-size:1.6rem;color:var(--barn)}
+  .card ul{margin:.4rem 0 0;padding-left:1.2rem}
+  .card .tip{margin-top:.8rem;font-size:.92rem;color:#5d5048}
+
+  .how{background:var(--field);color:#fff}
+  .how h2{color:#fff}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;list-style:none;padding:0;margin:0;counter-reset:n}
+  .steps li{counter-increment:n;background:rgba(255,255,255,.08);border-radius:8px;padding:1.5rem}
+  .steps li::before{content:counter(n);display:inline-flex;width:2.2rem;height:2.2rem;align-items:center;justify-content:center;border-radius:50%;background:#fff;color:var(--field);font:800 1.1rem "Roboto Slab",serif;margin-bottom:.6rem}
+  .steps h3{margin:0 0 .3rem;font-size:1.25rem}
+  .steps p{margin:0;color:#e5ecdf}
+
+  .find-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:2.5rem;align-items:start}
+  dl{display:grid;grid-template-columns:auto 1fr;gap:.6rem 1.3rem;margin:0}
+  dt{font-weight:800;color:var(--barn)}
+  dd{margin:0}
+  iframe{width:100%;height:320px;border:0;border-radius:8px}
+  footer{text-align:center;font-size:.85rem;padding:1.6rem 1rem;background:var(--barn-dk);color:#ecd9d2}
+
+  @media (max-width:800px){
+    .hero-grid,.cuts-grid,.find-grid{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="preview" role="note">This is a free concept preview made by <strong>Brendan McBain</strong>. It is not the official website of Corning Meat Processing Services.</div>
+
+<header>
+  <a class="logo" href="#">Corning Meat Processing</a>
+  <a class="tel" href="tel:+16413223614">641-322-3614</a>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-grid">
+    <div>
+      <span class="stamp">Corning, Iowa</span>
+      <h1 id="hero-title">Your beef, cut the way your family eats it.</h1>
+      <p>A local meat processor on Davis Avenue in Corning, serving Adams County farm families for decades.</p>
+      <a class="btn" href="tel:+16413223614">Call to schedule</a>
+      <a class="btn ghost" href="#cuts">Plan your cuts</a>
+    </div>
+    <svg class="package" viewBox="0 0 320 240" aria-hidden="true">
+      <!-- butcher-paper bundle with twine -->
+      <path d="M30 70 L160 30 L290 70 L290 180 L160 220 L30 180Z" fill="#efe6d6" stroke="#cdbca0" stroke-width="2"/>
+      <path d="M30 70 L160 110 L290 70 M160 110 V220" fill="none" stroke="#d8c8ad" stroke-width="2"/>
+      <path d="M95 50 L225 90 L225 200 M225 90 L95 130 L95 200" fill="none" stroke="#b98d58" stroke-width="4"/>
+      <path d="M225 90 q-20 -30 -5 -40 q15 10 5 40 q20 -25 35 -15 q-10 20 -35 15" fill="none" stroke="#b98d58" stroke-width="4" stroke-linecap="round"/>
+      <rect x="110" y="140" width="90" height="44" transform="rotate(10 155 162)" fill="#fff" stroke="#8c2f23" stroke-width="2"/>
+      <text x="155" y="160" text-anchor="middle" transform="rotate(10 155 162)" font-family="Roboto Slab, serif" font-weight="800" font-size="13" fill="#8c2f23">RIBEYE</text>
+      <text x="155" y="176" text-anchor="middle" transform="rotate(10 155 162)" font-family="Mulish, sans-serif" font-size="10" fill="#231b17">1" thick · 2 per pk</text>
+    </svg>
+  </div>
+</section>
+
+<section id="cuts" aria-labelledby="cuts-title">
+  <div class="wrap">
+    <h2 id="cuts-title">Know your cuts before you call</h2>
+    <p class="lede">Tap a part of the steer to see the cuts that come from it. It makes your cutting instructions a lot easier to fill out.</p>
+    <div class="cuts-grid">
+      <svg class="steer" viewBox="0 0 520 300" role="group" aria-label="Beef cuts chart">
+        <path class="cut" data-k="chuck" tabindex="0" role="button" aria-label="Chuck" d="M110 80 L190 70 L200 190 L115 190 Q95 150 110 80Z"/>
+        <path class="cut" data-k="rib" tabindex="0" role="button" aria-label="Rib" d="M190 70 L255 68 L258 150 L196 152Z"/>
+        <path class="cut" data-k="loin" tabindex="0" role="button" aria-label="Loin" d="M255 68 L345 72 L345 150 L258 150Z"/>
+        <path class="cut" data-k="round" tabindex="0" role="button" aria-label="Round" d="M345 72 L410 85 Q440 130 420 205 L360 205 L345 150Z"/>
+        <path class="cut" data-k="brisket" tabindex="0" role="button" aria-label="Brisket and plate" d="M196 152 L345 150 L360 205 L200 205 L200 190Z"/>
+        <path class="cut" data-k="ground" tabindex="0" role="button" aria-label="Ground beef and stew" d="M60 70 Q80 45 110 55 L110 80 Q95 150 115 190 L90 175 Q60 140 60 70Z"/>
+        <!-- legs, tail, head outline -->
+        <path d="M130 190 V255 H150 V195 M175 195 V255 H195 V200 M370 205 V255 H390 V205 M395 205 V255 H415 V205" fill="#d9c3ab" stroke="#5f1f17" stroke-width="2"/>
+        <path d="M425 100 q25 20 15 80" fill="none" stroke="#5f1f17" stroke-width="3"/>
+        <path d="M60 70 L35 60 L30 95 L55 110" fill="#d9c3ab" stroke="#5f1f17" stroke-width="2"/>
+        <text x="150" y="135">CHUCK</text><text x="207" y="112">RIB</text><text x="285" y="112">LOIN</text>
+        <text x="370" y="145">ROUND</text><text x="245" y="183">BRISKET &amp; PLATE</text><text x="66" y="118" font-size="10">GROUND</text>
+      </svg>
+      <div class="card" aria-live="polite">
+        <h3 id="c-h"></h3>
+        <ul id="c-list"></ul>
+        <p class="tip" id="c-tip"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <h2 id="how-title">How it works</h2>
+    <ol class="steps">
+      <li><h3>Call to schedule</h3><p>Give us a call at 641-322-3614 to set a date and talk through what you're bringing in.</p></li>
+      <li><h3>Tell us your cuts</h3><p>Steak thickness, roast size, how much ground, how many per package. Not sure? Ask.</p></li>
+      <li><h3>Pick it up</h3><p>Pick up your order, packaged and ready for the freezer. Ask when you call how long it'll take.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section aria-labelledby="find-title">
+  <div class="wrap find-grid">
+    <div>
+      <h2 id="find-title">Find us</h2>
+      <dl>
+        <dt>Address</dt><dd>501 Davis Avenue<br>Corning, IA 50841</dd>
+        <dt>Phone</dt><dd><a href="tel:+16413223614">641-322-3614</a></dd>
+        <dt>Email</dt><dd><a href="mailto:corningmeatproc@gmail.com">corningmeatproc@gmail.com</a></dd>
+        <dt>Hours</dt><dd>Call for current hours.</dd>
+        <dt>Facebook</dt><dd><a href="https://www.facebook.com/people/Corning-Meat-Processing-Services-Inc/100086702510189/">Corning Meat Processing on Facebook</a></dd>
+      </dl>
+    </div>
+    <iframe title="Map showing Corning Meat Processing Services" loading="lazy"
+      src="https://www.openstreetmap.org/export/embed.html?bbox=-94.7428%2C40.9832%2C-94.7268%2C40.9912&amp;layer=mapnik&amp;marker=40.9872973%2C-94.7348576"></iframe>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>Corning Meat Processing Services, Inc.</strong> · 501 Davis Avenue, Corning, Iowa · <a href="tel:+16413223614">641-322-3614</a><br>
+  Concept preview by Brendan McBain. Not affiliated with or endorsed by Corning Meat Processing Services.
+</footer>
+
+<script>
+  const cuts = {
+    chuck:   ["Chuck", ["Chuck roast", "Arm roast", "Flat iron steak", "Ground chuck"], "Great for slow cooking and pot roast."],
+    rib:     ["Rib", ["Ribeye steaks", "Prime rib roast", "Short ribs"], "Tell us how thick you like your ribeyes."],
+    loin:    ["Loin", ["T-bone", "Porterhouse", "New York strip", "Sirloin", "Tenderloin"], "Choose T-bones, or strip and tenderloin separately. Not both."],
+    round:   ["Round", ["Round steak", "Rump roast", "Eye of round", "Cube steak"], "Lean cuts. Many families have some of the round made into cube steak or ground."],
+    brisket: ["Brisket & plate", ["Brisket", "Skirt steak", "Short ribs", "Stew meat"], "Smoking a brisket? Ask for it whole."],
+    ground:  ["Ground & stew", ["Ground beef", "Stew meat", "Soup bones"], "Tell us how many pounds per package."]
+  };
+  const parts = document.querySelectorAll('.steer path.cut');
+  function show(k){
+    const [h, list, tip] = cuts[k];
+    document.getElementById('c-h').textContent = h;
+    document.getElementById('c-list').innerHTML = list.map(x => `<li>${x}</li>`).join('');
+    document.getElementById('c-tip').textContent = tip;
+    parts.forEach(p => p.classList.toggle('on', p.dataset.k === k));
+  }
+  parts.forEach(p => {
+    p.addEventListener('click', () => show(p.dataset.k));
+    p.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(p.dataset.k); } });
+  });
+  show('rib');
+</script>
+</body>
+</html>

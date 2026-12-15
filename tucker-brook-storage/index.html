@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tucker Brook Self Storage · Milford, NH</title>
+<meta name="description" content="Self storage units on Perry Road in Milford, New Hampshire. 5x5, 5x10, 10x10 and 10x20 units. Call 603-249-5721.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --steel:#3d4852;
+    --brook:#2c7da0;
+    --door:#f28c28;      /* roll-up door orange */
+    --concrete:#eceae5;
+    --white:#ffffff;
+    --ink:#1e252b;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Barlow",system-ui,sans-serif;font-size:1.08rem;line-height:1.6;color:var(--ink);background:var(--concrete)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--door);outline-offset:3px}
+  .preview{background:var(--ink);color:#e5e5e5;font-size:.85rem;text-align:center;padding:.5rem 1rem}
+  .preview strong{color:#fff}
+  h1,h2,h3{font-family:"Barlow Condensed",sans-serif;font-weight:800;line-height:1;margin:0}
+
+  header{display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,5vw,4rem);background:var(--steel);color:#fff}
+  .logo{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:1.5rem;text-decoration:none;display:flex;align-items:center;gap:.6rem}
+  .logo svg{width:30px;height:30px}
+  .tel{font-weight:600;text-decoration:none;background:var(--door);color:var(--ink);padding:.5rem 1rem;border-radius:4px}
+
+  /* hero: a roll-up door that opens once */
+  .hero{background:var(--steel);color:#fff;padding:clamp(2.5rem,6vw,5rem) clamp(1rem,5vw,4rem);display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+  .hero h1{font-size:clamp(3rem,8vw,6.2rem);margin-bottom:1rem}
+  .hero p{font-size:1.25rem;max-width:34ch;color:#dde3e8;margin:0 0 1.8rem}
+  .btn{display:inline-block;background:var(--door);color:var(--ink);text-decoration:none;font-weight:600;padding:.9rem 1.4rem;border-radius:4px;margin:0 .5rem .5rem 0}
+  .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+  .unit{position:relative;aspect-ratio:4/3;width:100%;max-width:480px;justify-self:center;background:#2a333b;border:10px solid #56636e;border-bottom-width:16px;overflow:hidden}
+  .unit .inside{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;gap:6%;padding:0 8% 6%}
+  .box{background:#c89a62;border:3px solid #8f6a3d;border-radius:3px}
+  .rolldoor{position:absolute;inset:0;background:repeating-linear-gradient(180deg,var(--door) 0 22px,#d97716 22px 26px);transform-origin:top}
+  .rolldoor:after{content:"";position:absolute;left:44%;right:44%;bottom:8%;height:10px;background:#3d4852;border-radius:5px}
+  @media (prefers-reduced-motion:no-preference){
+    .rolldoor{animation:open 1.6s cubic-bezier(.6,0,.2,1) .6s forwards}
+  }
+  @media (prefers-reduced-motion:reduce){.rolldoor{transform:scaleY(.18)}}
+  @keyframes open{to{transform:scaleY(.18)}}
+
+  section{padding:clamp(3.5rem,8vw,6rem) clamp(1rem,5vw,4rem)}
+  .wrap{max-width:1100px;margin:0 auto}
+  h2{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:1rem;color:var(--steel)}
+
+  /* size picker */
+  .picker{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:start}
+  .sizes{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:1.5rem 0}
+  .sizes button{font:inherit;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:1.6rem;padding:1rem;border:3px solid var(--steel);background:#fff;color:var(--steel);border-radius:6px;cursor:pointer;text-align:left}
+  .sizes button small{display:block;font-family:"Barlow",sans-serif;font-weight:500;font-size:.9rem}
+  .sizes button[aria-pressed="true"]{background:var(--steel);color:#fff}
+  .plan{background:#fff;border-radius:8px;padding:1.6rem;border:1px solid #d3d0c8}
+  .plan svg{width:100%;height:auto;display:block}
+  .plan h3{font-size:2rem;color:var(--brook);margin-bottom:.4rem}
+  .plan p{margin:.3rem 0}
+  .fine{font-size:.9rem;color:#5a6268}
+
+  .how{background:var(--brook);color:#fff}
+  .how .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+  .how h2{color:#fff;margin-bottom:2rem}
+  .how h3{font-size:1.6rem;margin-bottom:.4rem}
+  .how p{margin:0;color:#e3f0f6}
+
+  .contact .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem}
+  .card{background:#fff;border-top:8px solid var(--door);padding:2rem;border-radius:4px}
+  .card dl{display:grid;grid-template-columns:auto 1fr;gap:.7rem 1.3rem;margin:0}
+  .card dt{font-weight:600}
+  .card dd{margin:0}
+  .map{min-height:320px;border-radius:4px;overflow:hidden;border:1px solid #cfccc4}
+  .map iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+
+  footer{background:var(--ink);color:#c2c8cd;font-size:.9rem;text-align:center;padding:2rem 1rem}
+  footer b{color:#fff}
+  @media (max-width:860px){
+    .hero,.picker,.contact .wrap{grid-template-columns:1fr}
+    .how .grid{grid-template-columns:1fr}
+  }
+  dd{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="preview" role="note">This is a free concept preview made by <strong>Brendan McBain</strong>. It is not the official website of Tucker Brook Self Storage.</div>
+
+<header>
+  <a class="logo" href="#"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="6" width="26" height="22" fill="#f28c28"/><path d="M2 6 L15 1 L28 6" fill="#fff"/><path d="M6 12h18M6 16h18M6 20h18M6 24h18" stroke="#d97716" stroke-width="2"/></svg>Tucker Brook Self Storage</a>
+  <a class="tel" href="tel:+16032495721">603-249-5721</a>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div>
+    <h1 id="hero-title">Room for your stuff, right here in Milford.</h1>
+    <p>Storage units from closet-sized to garage-sized on Perry Road. Call to check what's open.</p>
+    <a class="btn" href="tel:+16032495721">Call about a unit</a>
+    <a class="btn ghost" href="#sizes">Find your size</a>
+  </div>
+  <div class="unit" role="img" aria-label="Illustration of a storage unit door rolling open to show boxes inside">
+    <div class="inside">
+      <div class="box" style="width:22%;height:38%"></div>
+      <div class="box" style="width:18%;height:62%"></div>
+      <div class="box" style="width:26%;height:30%"></div>
+    </div>
+    <div class="rolldoor"></div>
+  </div>
+</section>
+
+<section id="sizes" aria-labelledby="sizes-title">
+  <div class="wrap picker">
+    <div>
+      <h2 id="sizes-title">Which size do you need?</h2>
+      <p>Pick a size to see roughly what fits. Not sure? Call and describe what you're storing.</p>
+      <div class="sizes" role="group" aria-label="Unit sizes">
+        <button type="button" data-w="5" data-d="5" aria-pressed="false">5×5<small>Closet</small></button>
+        <button type="button" data-w="5" data-d="10" aria-pressed="true">5×10<small>Walk-in closet</small></button>
+        <button type="button" data-w="10" data-d="10" aria-pressed="false">10×10<small>Small bedroom</small></button>
+        <button type="button" data-w="10" data-d="20" aria-pressed="false">10×20<small>One-car garage</small></button>
+      </div>
+    </div>
+    <div class="plan" aria-live="polite">
+      <svg id="floor" viewBox="0 0 400 220" role="img" aria-label="Floor plan of the selected unit compared with a person"></svg>
+      <h3 id="plan-title">5×10 unit</h3>
+      <p id="plan-text">About the size of a walk-in closet. Good for a studio apartment's furniture and boxes, or a mattress set, dresser and a stack of bins.</p>
+      <p class="fine">Sizes in feet. What fits depends on how you pack, so treat this as a rough guide.</p>
+    </div>
+  </div>
+</section>
+
+<section class="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <h2 id="how-title">How renting works</h2>
+    <div class="grid">
+      <div><h3>Call</h3><p>Phone 603-249-5721 on a weekday between 9 and 5 to ask what's available and current rates.</p></div>
+      <div><h3>Pick a unit</h3><p>Choose a size that fits. Units are not climate controlled, so plan for New Hampshire seasons.</p></div>
+      <div><h3>Move in</h3><p>Bring your things to 19 Perry Road and you're set.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div class="card">
+      <h2 id="contact-title">Talk to us</h2>
+      <dl>
+        <dt>Address</dt><dd>19 Perry Road<br>Milford, NH 03055</dd>
+        <dt>Phone</dt><dd><a href="tel:+16032495721">603-249-5721</a></dd>
+        <dt>Email</dt><dd><a href="mailto:tuckerbrookselfstorage@gmail.com">tuckerbrookselfstorage@gmail.com</a></dd>
+        <dt>Office</dt><dd>Monday to Friday, 9 AM to 5 PM</dd>
+      </dl>
+    </div>
+    <div class="map">
+      <iframe title="Map to Tucker Brook Self Storage" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-71.7077%2C42.8337%2C-71.6897%2C42.8417&amp;layer=mapnik&amp;marker=42.8377%2C-71.6987"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><b>Tucker Brook Self Storage</b> · 19 Perry Road, Milford, New Hampshire · <a href="tel:+16032495721">603-249-5721</a></p>
+  <p>Concept preview by Brendan McBain. Not affiliated with or endorsed by Tucker Brook Self Storage.</p>
+</footer>
+
+<script>
+  const info = {
+    "5x5":  ["5×5 unit","About the size of a hall closet. Good for boxes, seasonal decorations, sports gear or a few small pieces of furniture."],
+    "5x10": ["5×10 unit","About the size of a walk-in closet. Good for a studio apartment's furniture and boxes, or a mattress set, dresser and a stack of bins."],
+    "10x10":["10×10 unit","About the size of a small bedroom. Roughly the contents of a one-bedroom apartment: bed, sofa, table and boxes."],
+    "10x20":["10×20 unit","About the size of a one-car garage. Room for the contents of a larger home, or long items and bigger furniture."]
+  };
+  const svg = document.getElementById("floor");
+  function draw(w, d){
+    const s = 12; // px per foot
+    const x = 20, y = 20, ww = d*s, hh = w*s;
+    let g = `<rect x="0" y="0" width="400" height="220" fill="#f6f5f1"/>`;
+    for(let i=0;i<=40;i++){ g += `<line x1="${i*10}" y1="0" x2="${i*10}" y2="220" stroke="#e8e5dd"/>`; }
+    g += `<rect x="${x}" y="${y}" width="${ww}" height="${hh}" fill="#ffffff" stroke="#3d4852" stroke-width="4"/>`;
+    g += `<rect x="${x+ww-4}" y="${y+hh*0.15}" width="8" height="${hh*0.7}" fill="#f28c28"/>`;
+    g += `<text x="${x+ww/2}" y="${y+hh+22}" text-anchor="middle" font-family="Barlow" font-size="14" fill="#3d4852">${d} ft</text>`;
+    g += `<text x="${x-6}" y="${y+hh/2}" text-anchor="end" font-family="Barlow" font-size="14" fill="#3d4852" transform="rotate(-90 ${x-6} ${y+hh/2})">${w} ft</text>`;
+    // a person seen from above, 2 ft wide, for scale
+    g += `<g transform="translate(${x+ww+30},${y+20})"><circle cx="9" cy="9" r="7" fill="#2c7da0"/><rect x="0" y="16" width="18" height="4" rx="2" fill="#2c7da0"/><text x="9" y="38" text-anchor="middle" font-family="Barlow" font-size="12" fill="#5a6268">you</text></g>`;
+    svg.innerHTML = g;
+  }
+  document.querySelectorAll(".sizes button").forEach(b => b.addEventListener("click", () => {
+    document.querySelectorAll(".sizes button").forEach(o => o.setAttribute("aria-pressed","false"));
+    b.setAttribute("aria-pressed","true");
+    const key = b.dataset.w + "x" + b.dataset.d;
+    document.getElementById("plan-title").textContent = info[key][0];
+    document.getElementById("plan-text").textContent = info[key][1];
+    draw(+b.dataset.w, +b.dataset.d);
+  }));
+  draw(5,10);
+</script>
+</body>
+</html>

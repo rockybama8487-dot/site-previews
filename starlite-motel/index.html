@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Starlite Motel · Ronan, Montana</title>
+<meta name="description" content="Motel rooms on Main Street in Ronan, Montana, in the heart of the Mission Valley. Rooms with a refrigerator and air conditioning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sky:#bfe0ee;        /* big Montana sky */
+    --sky-deep:#7fb8d3;
+    --cherry:#d9434a;
+    --cream:#fffaf0;
+    --charcoal:#28323a;
+    --mtn:#5d7b8c;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Outfit",system-ui,sans-serif;font-size:1.08rem;line-height:1.6;color:var(--charcoal);background:var(--cream)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--cherry);outline-offset:3px}
+  .preview{background:var(--charcoal);color:#e8e8e8;font-size:.85rem;text-align:center;padding:.5rem 1rem}
+  .preview strong{color:#fff}
+
+  header{display:flex;justify-content:space-between;align-items:center;padding:1.1rem clamp(1rem,5vw,4rem);background:var(--sky)}
+  .logo{font-family:"Righteous",sans-serif;font-size:1.6rem;color:var(--cherry);text-decoration:none}
+  .tel{font-weight:700;text-decoration:none;border-bottom:2px solid var(--cherry)}
+
+  .hero{background:var(--sky);position:relative;overflow:hidden;padding:clamp(2rem,6vw,4.5rem) 0 0}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;max-width:1150px;margin:0 auto;position:relative;z-index:2;padding:0 clamp(1rem,5vw,4rem)}
+  .hero h1{font-family:"Righteous",sans-serif;font-weight:400;font-size:clamp(2.8rem,7vw,5.6rem);line-height:.98;margin:0 0 1.1rem;color:var(--charcoal)}
+  .hero p{font-size:1.25rem;max-width:34ch;margin:0 0 1.8rem}
+  .btn{display:inline-block;background:var(--cherry);color:#fff;text-decoration:none;font-weight:700;padding:.9rem 1.5rem;border-radius:40px;margin:0 .5rem .5rem 0}
+  .btn.alt{background:transparent;color:var(--charcoal);box-shadow:inset 0 0 0 2px var(--charcoal)}
+  .burst{width:100%;max-width:400px;justify-self:center}
+  @media (prefers-reduced-motion:no-preference){
+    .burst .rays{transform-origin:200px 200px;animation:spin 60s linear infinite}
+  }
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .mountains{display:block;width:100%;height:auto;margin-top:2rem}
+
+  section{padding:clamp(3.5rem,8vw,6rem) clamp(1rem,5vw,4rem)}
+  .wrap{max-width:1100px;margin:0 auto}
+  h2{font-family:"Righteous",sans-serif;font-weight:400;font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.05;margin:0 0 1.2rem}
+
+  .room{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+  .room-art{background:#fff;border-radius:28px;padding:1.5rem;border:3px solid var(--charcoal)}
+  .room-art svg{width:100%;height:auto;display:block}
+  .room ul{list-style:none;padding:0;margin:1.2rem 0 0}
+  .room li{display:flex;gap:.8rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid #e6dfd0}
+  .room li:before{content:"\2605";color:var(--cherry)}
+
+  .valley{background:var(--mtn);color:var(--cream)}
+  .valley .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+  .valley p{max-width:54ch}
+  .near{list-style:none;padding:0;margin:0}
+  .near li{padding:1rem 0;border-bottom:1px solid rgba(255,255,255,.3)}
+  .near b{display:block;font-size:1.15rem}
+
+  .find .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem;align-items:start}
+  .key{background:var(--cherry);color:#fff;border-radius:20px 20px 20px 4px;padding:2rem}
+  .key h3{font-family:"Righteous",sans-serif;font-weight:400;font-size:1.7rem;margin:0 0 1rem}
+  .key p{margin:.35rem 0}
+  .key a{font-weight:700}
+  .map{border-radius:20px;overflow:hidden;border:3px solid var(--charcoal);min-height:320px}
+  .map iframe{width:100%;min-height:320px;height:100%;border:0;display:block}
+
+  footer{background:var(--charcoal);color:#c9cfd3;font-size:.9rem;text-align:center;padding:2rem 1rem}
+  footer b{color:#fff}
+  @media (max-width:840px){
+    .hero-grid,.room,.valley .wrap,.find .wrap{grid-template-columns:1fr}
+    .burst{max-width:240px;order:-1}
+  }
+</style>
+</head>
+<body>
+<div class="preview" role="note">This is a free concept preview made by <strong>Brendan McBain</strong>. It is not the official website of the Starlite Motel.</div>
+
+<header>
+  <a class="logo" href="#">Starlite Motel</a>
+  <a class="tel" href="tel:+14066767000">406-676-7000</a>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-grid">
+    <div>
+      <h1 id="hero-title">A room on Main Street in Ronan.</h1>
+      <p>Simple motel rooms with a refrigerator and air conditioning, in the middle of Montana's Mission Valley.</p>
+      <a class="btn" href="tel:+14066767000">Call for a room</a>
+      <a class="btn alt" href="#valley">Around Ronan</a>
+    </div>
+    <svg class="burst" viewBox="0 0 400 400" role="img" aria-label="Mid-century starburst sign reading Starlite">
+      <g class="rays" fill="#d9434a">
+        <polygon points="200,10 214,170 200,200 186,170"/><polygon points="200,390 186,230 200,200 214,230"/>
+        <polygon points="10,200 170,186 200,200 170,214"/><polygon points="390,200 230,214 200,200 230,186"/>
+        <polygon points="66,66 183,175 200,200 175,183"/><polygon points="334,334 217,225 200,200 225,217"/>
+        <polygon points="334,66 225,183 200,200 217,175"/><polygon points="66,334 175,217 200,200 183,225"/>
+      </g>
+      <circle cx="200" cy="200" r="92" fill="#fffaf0" stroke="#28323a" stroke-width="5"/>
+      <text x="200" y="196" text-anchor="middle" font-family="Righteous, sans-serif" font-size="40" fill="#d9434a">Starlite</text>
+      <text x="200" y="232" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="20" letter-spacing="6" fill="#28323a">MOTEL</text>
+    </svg>
+  </div>
+  <svg class="mountains" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 200 L0 150 L140 90 L220 120 L330 40 L400 80 L470 30 L560 95 L650 60 L760 120 L880 70 L960 105 L1060 50 L1160 110 L1260 75 L1360 120 L1440 100 L1440 200Z" fill="#5d7b8c"/>
+    <path d="M330 40 L355 58 L345 62 L370 72 L400 80 L360 68 Z M470 30 L500 52 L485 54 L510 66 Z M1060 50 L1090 70 L1078 72 L1100 84 Z" fill="#fffaf0" opacity=".9"/>
+  </svg>
+</section>
+
+<section aria-labelledby="room-title">
+  <div class="wrap room">
+    <div>
+      <h2 id="room-title">What's in the room</h2>
+      <p>Clean, no-fuss rooms for a night or a longer stay in the valley.</p>
+      <ul>
+        <li>Refrigerator in the room</li>
+        <li>Air conditioning for summer nights</li>
+        <li>Right on Main Street, close to everything in town</li>
+      </ul>
+    </div>
+    <div class="room-art">
+      <svg viewBox="0 0 400 260" role="img" aria-label="Illustration of a motel room with a bed, a small refrigerator and an air conditioner">
+        <rect width="400" height="260" fill="#fffaf0"/>
+        <rect x="0" y="200" width="400" height="60" fill="#e9dfcb"/>
+        <rect x="260" y="40" width="100" height="60" rx="6" fill="#bfe0ee" stroke="#28323a" stroke-width="4"/>
+        <path d="M270 60h80M270 72h80M270 84h80" stroke="#28323a" stroke-width="3"/>
+        <rect x="40" y="140" width="190" height="70" rx="10" fill="#d9434a" stroke="#28323a" stroke-width="4"/>
+        <rect x="40" y="110" width="30" height="100" rx="6" fill="#28323a"/>
+        <rect x="80" y="125" width="60" height="25" rx="10" fill="#fffaf0" stroke="#28323a" stroke-width="3"/>
+        <rect x="280" y="130" width="70" height="90" rx="8" fill="#ffffff" stroke="#28323a" stroke-width="4"/>
+        <line x1="280" y1="165" x2="350" y2="165" stroke="#28323a" stroke-width="4"/>
+        <line x1="338" y1="140" x2="338" y2="155" stroke="#28323a" stroke-width="4"/>
+        <line x1="338" y1="175" x2="338" y2="200" stroke="#28323a" stroke-width="4"/>
+        <text x="310" y="245" text-anchor="middle" font-family="Outfit" font-size="13" fill="#28323a">fridge</text>
+        <text x="310" y="28" text-anchor="middle" font-family="Outfit" font-size="13" fill="#28323a">A/C</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="valley" class="valley" aria-labelledby="valley-title">
+  <div class="wrap">
+    <div>
+      <h2 id="valley-title">Stay in the Mission Valley</h2>
+      <p>Ronan sits on Highway 93 in the Mission Valley, with the Mission Mountains rising to the east. It's a handy stop between Missoula and Flathead Lake, and a quiet place to sleep after a day outdoors.</p>
+    </div>
+    <ul class="near">
+      <li><b>Mission Mountains</b>Right on the eastern skyline</li>
+      <li><b>Ninepipe National Wildlife Refuge</b>A short drive south of town</li>
+      <li><b>Flathead Lake</b>North up Highway 93 toward Polson</li>
+    </ul>
+  </div>
+</section>
+
+<section class="find" aria-labelledby="find-title">
+  <div class="wrap">
+    <div class="key">
+      <h3 id="find-title">Get a room</h3>
+      <p>Call to check availability and rates.</p>
+      <p><a href="tel:+14066767000">406-676-7000</a></p>
+      <p>Email: <a href="mailto:starlitemotelinronan@yahoo.com">starlitemotelinronan@yahoo.com</a></p>
+      <p style="margin-top:1.2rem">18 Main Street SW<br>Ronan, MT 59864</p>
+    </div>
+    <div class="map">
+      <iframe title="Map to the Starlite Motel" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-114.1069%2C47.5251%2C-114.0889%2C47.5331&amp;layer=mapnik&amp;marker=47.5292%2C-114.0979"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><b>Starlite Motel</b> · 18 Main Street SW, Ronan, Montana · <a href="tel:+14066767000">406-676-7000</a></p>
+  <p>Concept preview by Brendan McBain. Not affiliated with or endorsed by the Starlite Motel.</p>
+</footer>
+</body>
+</html>

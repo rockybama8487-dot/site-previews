@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sickles Trucking &amp; Repair · Auto repair in Greenfield, Iowa</title>
+<meta name="description" content="Neighborhood auto repair on West Iowa Street in Greenfield, Iowa. Service is the difference.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;800&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --denim:#1f3b5c;
+    --denim-dk:#142a43;
+    --orange:#f07b22;
+    --amber:#f5b323;
+    --red:#d63c2f;
+    --green:#2e9e5b;
+    --paper:#f4f2ee;
+    --ink:#1b2230;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Karla",system-ui,sans-serif;font-size:1.08rem;line-height:1.65;color:var(--ink);background:var(--paper)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+  h1,h2,h3,.logo,.btn,.big{font-family:"Saira Condensed",sans-serif;text-transform:uppercase}
+  .preview{background:#000;color:#ccc;font-size:.85rem;text-align:center;padding:.5rem 1rem}
+  .preview strong{color:#fff}
+
+  header{display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,5vw,4rem);background:var(--denim-dk);color:#fff}
+  .logo{font-weight:800;font-size:1.55rem;text-decoration:none;letter-spacing:.02em}
+  .logo span{color:var(--orange)}
+  .tel{font-weight:700;text-decoration:none;color:var(--amber)}
+
+  .hero{background:var(--denim);color:#fff;padding:4rem clamp(1rem,5vw,4rem);position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-80px;bottom:-80px;width:360px;height:360px;border-radius:50%;border:40px solid rgba(255,255,255,.05)}
+  .hero-inner{max-width:1100px;margin:0 auto;position:relative;z-index:1}
+  .slogan{display:inline-block;background:var(--orange);color:var(--denim-dk);font:800 1rem "Saira Condensed",sans-serif;text-transform:uppercase;letter-spacing:.1em;padding:.3rem .8rem;margin-bottom:1.2rem}
+  .hero h1{font-size:clamp(2.8rem,7vw,5.2rem);line-height:.95;margin:0 0 1rem;font-weight:800;max-width:14ch}
+  .hero p{color:#cfdbe8;max-width:34rem;margin:0 0 1.8rem;font-size:1.15rem}
+  .btn{display:inline-block;font-weight:800;font-size:1.2rem;text-decoration:none;padding:.75rem 1.5rem;background:var(--orange);color:var(--denim-dk);border-radius:4px;margin:0 .5rem .6rem 0}
+  .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+
+  .proof{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-bottom:4px solid var(--orange)}
+  .proof div{padding:1.4rem 1rem;text-align:center;border-right:1px solid #e5e2dc}
+  .proof div:last-child{border-right:0}
+  .big{display:block;font-size:2.3rem;font-weight:800;color:var(--denim);line-height:1}
+
+  section{padding:4.5rem clamp(1rem,5vw,4rem)}
+  .wrap{max-width:1100px;margin:0 auto}
+  h2{font-size:clamp(2.2rem,4.5vw,3.2rem);margin:0 0 .4rem;font-weight:800;color:var(--denim);line-height:1}
+  .lede{max-width:42rem;margin:0 0 2rem}
+
+  /* dashboard */
+  .dash-sec{background:var(--ink);color:#fff}
+  .dash-sec h2{color:#fff}
+  .dash-sec .lede{color:#b9c3cf}
+  .dash{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+  .cluster{background:radial-gradient(circle at 50% 40%,#2a3444,#10151d);border-radius:120px 120px 24px 24px;padding:2.2rem 1.6rem 1.6rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;border:3px solid #343f50}
+  .cluster button{background:#0b0f15;border:2px solid #2b3545;border-radius:14px;padding:.9rem .4rem .6rem;cursor:pointer;color:#7d8796;font:600 .85rem "Karla",sans-serif;display:flex;flex-direction:column;align-items:center;gap:.4rem;transition:color .2s,border-color .2s,box-shadow .2s}
+  .cluster button svg{width:40px;height:40px}
+  .cluster button[aria-pressed="true"]{color:var(--c);border-color:var(--c);box-shadow:0 0 18px -2px var(--c)}
+  .readout{background:#fff;color:var(--ink);border-radius:14px;padding:1.8rem;min-height:220px}
+  .readout h3{margin:0 0 .3rem;font-size:1.9rem;font-weight:800;color:var(--denim)}
+  .badge{display:inline-block;font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;padding:.2rem .7rem;border-radius:999px;color:#fff;margin-bottom:.8rem}
+  .readout p{margin:0 0 .6rem}
+  .small{font-size:.88rem;color:#6a7280}
+
+  .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+  .svc{background:#fff;border-left:6px solid var(--orange);padding:1.2rem 1.4rem}
+  .svc h3{margin:0 0 .2rem;font-size:1.4rem;font-weight:800;color:var(--denim)}
+  .svc p{margin:0;color:#4d5563}
+
+  .find{background:#e8e4dc}
+  .find-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:2.5rem;align-items:start}
+  dl{display:grid;grid-template-columns:auto 1fr;gap:.6rem 1.3rem;margin:0}
+  dt{font:800 1.1rem "Saira Condensed",sans-serif;text-transform:uppercase;color:var(--orange)}
+  dd{margin:0}
+  iframe{width:100%;height:320px;border:0;border-radius:6px}
+  footer{text-align:center;font-size:.85rem;padding:1.6rem 1rem;background:var(--denim-dk);color:#a9b8c8}
+
+  @media (max-width:800px){
+    .dash,.find-grid{grid-template-columns:1fr}
+    .proof{grid-template-columns:1fr}
+    .proof div{border-right:0;border-bottom:1px solid #e5e2dc}
+  }
+  dd{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="preview" role="note">This is a free concept preview made by <strong>Brendan McBain</strong>. It is not the official website of Sickles Trucking &amp; Repair.</div>
+
+<header>
+  <a class="logo" href="#">Sickles <span>Repair</span></a>
+  <a class="tel" href="tel:+16417436618">641-743-6618</a>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-inner">
+    <span class="slogan">Service is the difference</span>
+    <h1 id="hero-title">Your neighborhood shop in Greenfield.</h1>
+    <p>Honest auto repair on West Iowa Street. Bring it in, tell us what it's doing, and we'll tell you straight what it needs.</p>
+    <a class="btn" href="tel:+16417436618">Call to bring it in</a>
+    <a class="btn ghost" href="#dash">Got a light on?</a>
+  </div>
+</section>
+
+<div class="proof">
+  <div><span class="big">4.7 ★</span>average customer rating on Birdeye</div>
+  <div><span class="big">250+</span>customer reviews</div>
+  <div><span class="big">Sat AM</span>open Saturday mornings</div>
+</div>
+
+<section class="dash-sec" id="dash" aria-labelledby="dash-title">
+  <div class="wrap">
+    <h2 id="dash-title">Got a light on the dash?</h2>
+    <p class="lede">Tap the light you're seeing to find out what it usually means and how soon to call.</p>
+    <div class="dash">
+      <div class="cluster" role="group" aria-label="Dashboard warning lights">
+        <button type="button" data-k="engine" style="--c:#f5b323" aria-pressed="true">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M6 16 H10 V12 H20 V9 H14 M17 9 V12 M20 12 H26 L29 16 H33 V26 H29 L26 30 H12 L10 26 H6Z"/></svg>Check engine</button>
+        <button type="button" data-k="oil" style="--c:#d63c2f" aria-pressed="false">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M4 18 H10 L14 14 H26 L34 10 L30 24 H10 L4 18Z M34 22 q2 3 0 5 q-2 -2 0 -5Z"/></svg>Oil pressure</button>
+        <button type="button" data-k="battery" style="--c:#d63c2f" aria-pressed="false">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="12" width="30" height="20" rx="2"/><path d="M10 12 V9 H15 V12 M25 12 V9 H30 V12 M10 22 H16 M24 22 H30 M27 19 V25"/></svg>Battery</button>
+        <button type="button" data-k="temp" style="--c:#d63c2f" aria-pressed="false">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 V24 M20 10 H26 M20 15 H26 M20 20 H26"/><circle cx="20" cy="28" r="4"/><path d="M8 34 q3 -3 6 0 t6 0 t6 0 t6 0"/></svg>Temperature</button>
+        <button type="button" data-k="brake" style="--c:#d63c2f" aria-pressed="false">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="20" cy="20" r="10"/><path d="M8 10 a16 16 0 0 0 0 20 M32 10 a16 16 0 0 1 0 20 M20 14 V21 M20 25 v1"/></svg>Brakes</button>
+        <button type="button" data-k="tire" style="--c:#f5b323" aria-pressed="false">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M10 12 q-4 10 2 20 H28 q6 -10 2 -20 M8 32 H32 M20 15 V23 M20 27 v1"/></svg>Tire pressure</button>
+      </div>
+      <div class="readout" aria-live="polite">
+        <h3 id="r-h"></h3>
+        <span class="badge" id="r-b"></span>
+        <p id="r-p"></p>
+        <p class="small">General guidance only. Every car is different, so when in doubt, call the shop.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="svc-title">
+  <div class="wrap">
+    <h2 id="svc-title">What we work on</h2>
+    <p class="lede">Everyday repair and maintenance for the cars and trucks people in Greenfield drive.</p>
+    <div class="services">
+      <div class="svc"><h3>Diagnostics</h3><p>Warning lights, odd noises, and "it's just not right."</p></div>
+      <div class="svc"><h3>Brakes</h3><p>Squeals, grinding, or a soft pedal.</p></div>
+      <div class="svc"><h3>Maintenance</h3><p>Oil changes and the regular service that keeps it running.</p></div>
+      <div class="svc"><h3>General repair</h3><p>Call and describe the problem; we'll tell you if we can help.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="find" aria-labelledby="find-title">
+  <div class="wrap find-grid">
+    <div>
+      <h2 id="find-title">Find the shop</h2>
+      <dl>
+        <dt>Address</dt><dd>111 West Iowa Street<br>Greenfield, IA 50849</dd>
+        <dt>Phone</dt><dd><a href="tel:+16417436618">641-743-6618</a></dd>
+        <dt>Email</dt><dd><a href="mailto:sicklestruckingandrepair@gmail.com">sicklestruckingandrepair@gmail.com</a></dd>
+        <dt>Hours</dt><dd>Mon–Fri 7 am – 5 pm<br>Sat 7:30 am – noon<br><small>From public listings; call to confirm.</small></dd>
+      </dl>
+    </div>
+    <iframe title="Map showing Sickles Trucking and Repair in Greenfield" loading="lazy"
+      src="https://www.openstreetmap.org/export/embed.html?bbox=-94.4701%2C41.3013%2C-94.4541%2C41.3093&amp;layer=mapnik&amp;marker=41.3053093%2C-94.4621611"></iframe>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>Sickles Trucking &amp; Repair</strong> · 111 West Iowa Street, Greenfield, Iowa · <a href="tel:+16417436618">641-743-6618</a><br>
+  Concept preview by Brendan McBain. Not affiliated with or endorsed by Sickles Trucking &amp; Repair.
+</footer>
+
+<script>
+  const lights = {
+    engine:  ["Check engine", "Call soon", "#f5b323", "Something in the engine or emissions system needs a look. If it's steady, book a visit in the next few days. If it's flashing, ease off and call right away."],
+    oil:     ["Oil pressure", "Pull over now", "#d63c2f", "Low oil pressure can wreck an engine fast. Pull over safely, turn the engine off, and call before driving further."],
+    battery: ["Battery / charging", "Call today", "#f07b22", "The charging system isn't keeping up. You may only have a short time before the car won't restart."],
+    temp:    ["Engine temperature", "Pull over now", "#d63c2f", "The engine is running hot. Pull over, shut it off, and let it cool. Never open a hot radiator cap."],
+    brake:   ["Brake warning", "Call today", "#d63c2f", "Check that the parking brake is fully off. If the light stays on, have the brakes checked before you drive much more."],
+    tire:    ["Tire pressure", "Check soon", "#f5b323", "One or more tires are low. Check the pressures and fill them up. If one keeps going low, bring it in."]
+  };
+  function show(k){
+    const [h, b, c, p] = lights[k];
+    document.getElementById('r-h').textContent = h;
+    const badge = document.getElementById('r-b'); badge.textContent = b; badge.style.background = c;
+    document.getElementById('r-p').textContent = p;
+    document.querySelectorAll('.cluster button').forEach(x => x.setAttribute('aria-pressed', x.dataset.k === k));
+  }
+  document.querySelectorAll('.cluster button').forEach(x => x.addEventListener('click', () => show(x.dataset.k)));
+  show('engine');
+</script>
+</body>
+</html>

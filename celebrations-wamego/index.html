@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Celebrations Event Center · Wamego, Kansas</title>
+<meta name="description" content="A party and meeting room for up to 60 guests at 5th and Elm in Wamego, Kansas, with a small kitchen and accessible restrooms.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --plum:#4b2142;
+    --blush:#f8e1dc;
+    --gold:#d9a441;
+    --teal:#2f7f7a;
+    --coral:#e36b5a;
+    --paper:#fffaf6;
+    --ink:#2b1f29;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Work Sans",system-ui,sans-serif;font-size:1.06rem;line-height:1.65;color:var(--ink);background:var(--paper)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  h1,h2,h3,.logo{font-family:"Fraunces",Georgia,serif}
+  .preview{background:var(--ink);color:#e6dde3;font-size:.85rem;text-align:center;padding:.5rem 1rem}
+  .preview strong{color:#fff}
+
+  header{display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,5vw,4rem)}
+  .logo{font-weight:800;font-size:1.45rem;text-decoration:none;color:var(--plum)}
+  .tel{font-weight:600;text-decoration:none;color:var(--teal)}
+
+  .hero{position:relative;overflow:hidden;background:var(--plum);color:#fff;padding:5rem clamp(1rem,5vw,4rem);text-align:center}
+  .confetti{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .confetti rect,.confetti circle{animation:fall 9s linear infinite}
+  @keyframes fall{from{transform:translateY(-40px) rotate(0)}to{transform:translateY(560px) rotate(260deg)}}
+  .hero > div{position:relative;max-width:760px;margin:0 auto}
+  .kicker{display:inline-block;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;color:var(--gold);margin-bottom:1rem}
+  .hero h1{font-size:clamp(2.6rem,6.5vw,4.8rem);line-height:1.02;margin:0 0 1.1rem;font-weight:800}
+  .hero h1 em{color:var(--gold)}
+  .hero p{font-size:1.15rem;margin:0 auto 2rem;max-width:34rem;color:#f0e4ec}
+  .btn{display:inline-block;font-weight:600;text-decoration:none;padding:.9rem 1.6rem;border-radius:999px;background:var(--gold);color:var(--ink);margin:.3rem}
+  .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+
+  section{padding:4.5rem clamp(1rem,5vw,4rem)}
+  .wrap{max-width:1100px;margin:0 auto}
+  h2{font-size:clamp(2rem,4vw,2.9rem);margin:0 0 .5rem;color:var(--plum);line-height:1.1}
+  .lede{max-width:40rem;margin:0 0 2rem}
+
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .fact{background:var(--blush);border-radius:20px;padding:1.6rem}
+  .fact b{display:block;font-family:"Fraunces",serif;font-size:2.4rem;color:var(--plum);line-height:1.1}
+
+  /* planner */
+  .plan{background:#fff;border-top:1px solid #f0e2dd;border-bottom:1px solid #f0e2dd}
+  .plan-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:2.5rem;align-items:center}
+  .control label{font-weight:600;display:block;margin-bottom:.4rem}
+  .count{font-family:"Fraunces",serif;font-size:4rem;font-weight:800;color:var(--teal);line-height:1}
+  .control input{width:100%;accent-color:var(--teal);margin:1rem 0}
+  .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem}
+  .tags button{font:600 .95rem "Work Sans",sans-serif;border:2px solid var(--plum);background:#fff;color:var(--plum);padding:.4rem .9rem;border-radius:999px;cursor:pointer}
+  .tags button:hover{background:var(--blush)}
+  .note{font-size:.9rem;color:#6b5a66;margin-top:1rem}
+  .room{width:100%;height:auto;background:var(--blush);border-radius:20px}
+
+  .uses{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+  .use{border:2px dashed var(--gold);border-radius:18px;padding:1.2rem;text-align:center}
+  .use span{font-size:2rem;display:block}
+  .use h3{margin:.4rem 0 0;font-size:1.15rem;color:var(--plum)}
+
+  .find{background:var(--blush)}
+  .find-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:2.5rem;align-items:start}
+  dl{display:grid;grid-template-columns:auto 1fr;gap:.6rem 1.3rem;margin:0}
+  dt{font-weight:600;color:var(--teal)}
+  dd{margin:0}
+  iframe{width:100%;height:320px;border:0;border-radius:20px}
+  footer{text-align:center;font-size:.85rem;padding:1.6rem 1rem;background:var(--plum);color:#e7d6e1}
+
+  @media (max-width:800px){
+    .facts,.plan-grid,.find-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){.confetti rect,.confetti circle{animation:none}}
+</style>
+</head>
+<body>
+<div class="preview" role="note">This is a free concept preview made by <strong>Brendan McBain</strong>. It is not the official website of Celebrations Event Center.</div>
+
+<header>
+  <a class="logo" href="#">Celebrations</a>
+  <a class="tel" href="tel:+17854562310">785-456-2310</a>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <svg class="confetti" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <rect x="80" y="0" width="10" height="16" fill="#d9a441"/><circle cx="210" cy="40" r="6" fill="#e36b5a" style="animation-delay:-3s"/>
+    <rect x="340" y="20" width="8" height="14" fill="#f8e1dc" style="animation-delay:-6s"/><circle cx="470" cy="0" r="5" fill="#2f7f7a" style="animation-delay:-1s"/>
+    <rect x="620" y="10" width="10" height="16" fill="#e36b5a" style="animation-delay:-4s"/><circle cx="760" cy="30" r="6" fill="#d9a441" style="animation-delay:-7s"/>
+    <rect x="890" y="0" width="8" height="14" fill="#2f7f7a" style="animation-delay:-2s"/><circle cx="1010" cy="20" r="5" fill="#f8e1dc" style="animation-delay:-5s"/>
+    <rect x="1130" y="10" width="10" height="16" fill="#d9a441" style="animation-delay:-8s"/><circle cx="560" cy="10" r="4" fill="#f8e1dc" style="animation-delay:-2.5s"/>
+  </svg>
+  <div>
+    <span class="kicker">5th &amp; Elm · Wamego, Kansas</span>
+    <h1 id="hero-title">A room for the moments <em>worth celebrating.</em></h1>
+    <p>Birthdays, showers, reunions and meetings. Celebrations is an event room for up to 60 guests, a block off Lincoln Avenue.</p>
+    <a class="btn" href="tel:+17854562310">Call to check a date</a>
+    <a class="btn ghost" href="#plan">Plan your party</a>
+  </div>
+</section>
+
+<section aria-labelledby="room-title">
+  <div class="wrap">
+    <h2 id="room-title">The room</h2>
+    <p class="lede">A cozy room with the basics you need to host.</p>
+    <div class="facts">
+      <div class="fact"><b>60</b>guests, at most</div>
+      <div class="fact"><b>Kitchen</b>a small kitchen for food and drinks</div>
+      <div class="fact"><b>Accessible</b>restrooms that work for every guest</div>
+    </div>
+  </div>
+</section>
+
+<section class="plan" id="plan" aria-labelledby="plan-title">
+  <div class="wrap plan-grid">
+    <div class="control">
+      <h2 id="plan-title">How many are coming?</h2>
+      <label for="guests">Slide to your guest count</label>
+      <div class="count" id="count" aria-live="polite">30</div>
+      <input id="guests" type="range" min="6" max="60" step="1" value="30">
+      <div class="tags" aria-label="Quick picks">
+        <button type="button" data-n="12">Birthday dinner</button>
+        <button type="button" data-n="30">Baby shower</button>
+        <button type="button" data-n="48">Family reunion</button>
+        <button type="button" data-n="60">Full house</button>
+      </div>
+      <p class="note" id="tables"></p>
+    </div>
+    <svg class="room" id="room" viewBox="0 0 480 320" role="img" aria-label="Sketch of round tables for your guest count"></svg>
+  </div>
+</section>
+
+<section aria-labelledby="uses-title">
+  <div class="wrap">
+    <h2 id="uses-title">Made for</h2>
+    <div class="uses">
+      <div class="use"><span aria-hidden="true">🎂</span><h3>Birthdays</h3></div>
+      <div class="use"><span aria-hidden="true">🍼</span><h3>Baby &amp; bridal showers</h3></div>
+      <div class="use"><span aria-hidden="true">👨‍👩‍👧</span><h3>Family reunions</h3></div>
+      <div class="use"><span aria-hidden="true">🎓</span><h3>Graduation parties</h3></div>
+      <div class="use"><span aria-hidden="true">📋</span><h3>Club &amp; business meetings</h3></div>
+    </div>
+  </div>
+</section>
+
+<section class="find" aria-labelledby="find-title">
+  <div class="wrap find-grid">
+    <div>
+      <h2 id="find-title">Find us</h2>
+      <dl>
+        <dt>Address</dt><dd>503 Elm Street<br>Wamego, KS 66547</dd>
+        <dt>Where</dt><dd>5th and Elm, one block west of Lincoln Avenue</dd>
+        <dt>Phone</dt><dd><a href="tel:+17854562310">785-456-2310</a></dd>
+        <dt>Email</dt><dd><a href="mailto:celebrations2310@gmail.com">celebrations2310@gmail.com</a></dd>
+        <dt>Booking</dt><dd>Call or email to check dates and rates.</dd>
+      </dl>
+    </div>
+    <iframe title="Map showing Celebrations Event Center in Wamego" loading="lazy"
+      src="https://www.openstreetmap.org/export/embed.html?bbox=-96.3146%2C39.1984%2C-96.2986%2C39.2064&amp;layer=mapnik&amp;marker=39.2024003%2C-96.3065906"></iframe>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>Celebrations Event Center</strong> · 503 Elm Street, Wamego, Kansas · <a href="tel:+17854562310">785-456-2310</a><br>
+  Concept preview by Brendan McBain. Not affiliated with or endorsed by Celebrations Event Center.
+</footer>
+
+<script>
+  const range = document.getElementById('guests'), room = document.getElementById('room');
+  const NS = 'http://www.w3.org/2000/svg';
+  function el(tag, attrs){ const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; }
+  function draw(n){
+    document.getElementById('count').textContent = n;
+    const tables = Math.ceil(n / 6);  // round tables of six, just a sketch
+    document.getElementById('tables').textContent = `About ${tables} round table${tables > 1 ? 's' : ''} of six. A sketch only; call to talk through your layout.`;
+    room.replaceChildren(el('rect', {x: 360, y: 20, width: 100, height: 40, rx: 8, fill: '#d9a441'}));
+    const label = el('text', {x: 410, y: 45, 'text-anchor': 'middle', 'font-size': 13, fill: '#2b1f29', 'font-family': 'Work Sans'}); label.textContent = 'Food table'; room.appendChild(label);
+    let seated = 0;
+    for (let t = 0; t < tables; t++){
+      const cx = 55 + (t % 4) * 85, cy = 70 + Math.floor(t / 4) * 85;
+      room.appendChild(el('circle', {cx, cy, r: 22, fill: '#fff', stroke: '#4b2142', 'stroke-width': 2}));
+      for (let s = 0; s < 6 && seated < n; s++, seated++){
+        const a = s / 6 * Math.PI * 2;
+        room.appendChild(el('circle', {cx: cx + Math.cos(a) * 32, cy: cy + Math.sin(a) * 32, r: 6, fill: '#2f7f7a'}));
+      }
+    }
+  }
+  range.addEventListener('input', () => draw(+range.value));
+  document.querySelectorAll('.tags button').forEach(b => b.addEventListener('click', () => { range.value = b.dataset.n; draw(+b.dataset.n); }));
+  draw(30);
+</script>
+</body>
+</html>

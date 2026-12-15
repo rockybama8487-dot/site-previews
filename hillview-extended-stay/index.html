@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hillview Extended Stay · American Falls, Idaho</title>
+<meta name="description" content="Furnished rooms by the night, week or month in American Falls, Idaho, right by I-86 Exit 40.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Bitter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sage:#7d8f6a;       /* sagebrush */
+    --sage-pale:#eef0e6;
+    --gold:#e0a83a;       /* wheat fields */
+    --lake:#2f6f8f;       /* American Falls Reservoir */
+    --sign:#1f6b3a;       /* interstate sign green */
+    --ink:#22281f;
+    --paper:#fbfaf5;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Bitter",Georgia,serif;font-size:1.06rem;line-height:1.65;color:var(--ink);background:var(--paper)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  h1,h2,h3,.btn,.logo,.sign{font-family:"Overpass",system-ui,sans-serif}
+  .preview{background:var(--ink);color:#ddd;font-size:.85rem;text-align:center;padding:.5rem 1rem}
+  .preview strong{color:#fff}
+
+  header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem clamp(1rem,5vw,4rem)}
+  .logo{font-weight:800;font-size:1.3rem;text-decoration:none;letter-spacing:.01em}
+  .logo span{color:var(--sage)}
+  .tel{font-family:"Overpass",sans-serif;font-weight:800;text-decoration:none;color:var(--lake)}
+
+  .hero{position:relative;overflow:hidden;background:linear-gradient(#f6e7c4 0%,#f9f1dc 55%,var(--paper) 100%);padding:3rem clamp(1rem,5vw,4rem) 0}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;max-width:1150px;margin:0 auto}
+  .hero h1{font-size:clamp(2.3rem,5.2vw,4rem);line-height:1.05;margin:0 0 1rem;font-weight:800}
+  .hero h1 em{font-style:normal;color:var(--lake)}
+  .hero p{max-width:34rem;margin:0 0 1.6rem}
+  .btn{display:inline-block;font-weight:800;text-decoration:none;padding:.85rem 1.4rem;border-radius:8px;background:var(--lake);color:#fff;margin:0 .5rem .6rem 0}
+  .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+  .sign{background:var(--sign);color:#fff;border:4px solid #fff;outline:3px solid var(--sign);border-radius:14px;padding:1.4rem 1.6rem;max-width:300px;margin:0 auto;box-shadow:0 14px 30px rgba(0,0,0,.18);transform:rotate(-2deg)}
+  .sign .shield{display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;background:#1d4f9c;border:3px solid #fff;border-radius:10px 10px 32px 32px;font-weight:800;font-size:1.3rem;position:relative}
+  .sign .shield::before{content:"";position:absolute;top:0;left:0;right:0;height:14px;background:#c8102e;border-radius:7px 7px 0 0}
+  .sign .shield b{position:relative;top:6px}
+  .sign .exit{font-weight:800;font-size:2.2rem;line-height:1;margin:.8rem 0 .3rem}
+  .sign .to{font-size:1.15rem;font-weight:600}
+  .hills{display:block;width:100%;height:110px;margin-top:2rem}
+
+  section{padding:4rem clamp(1rem,5vw,4rem)}
+  .wrap{max-width:1100px;margin:0 auto}
+  h2{font-size:clamp(1.8rem,3.5vw,2.6rem);margin:0 0 .6rem;font-weight:800}
+  .lede{max-width:40rem;margin:0 0 2rem}
+
+  /* stay-length switch */
+  .stay{background:var(--sage-pale)}
+  .switch{display:inline-flex;background:#fff;border-radius:999px;padding:.3rem;box-shadow:0 2px 10px rgba(0,0,0,.06);margin-bottom:1.6rem}
+  .switch button{font:800 1rem "Overpass",sans-serif;border:0;background:transparent;padding:.6rem 1.3rem;border-radius:999px;cursor:pointer;color:var(--ink)}
+  .switch button[aria-pressed="true"]{background:var(--sage);color:#fff}
+  .stay-card{background:#fff;border-radius:16px;padding:1.8rem;display:grid;grid-template-columns:auto 1fr;gap:1.5rem;align-items:center;max-width:760px;box-shadow:0 6px 24px rgba(0,0,0,.06)}
+  .cal{display:grid;grid-template-columns:repeat(7,14px);gap:4px}
+  .cal i{width:14px;height:14px;border-radius:3px;background:#e6e8de;transition:background .25s}
+  .cal i.on{background:var(--gold)}
+  .stay-card h3{margin:0 0 .3rem;font-size:1.35rem}
+  .stay-card p{margin:0}
+
+  .room{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+  .item{border:2px solid var(--sage-pale);border-radius:14px;padding:1.2rem;background:#fff}
+  .item svg{width:38px;height:38px;color:var(--lake)}
+  .item h3{margin:.5rem 0 .2rem;font-size:1.1rem}
+  .item p{margin:0;font-size:.95rem;color:#4b5244}
+
+  .find{background:var(--ink);color:#f1f1ea}
+  .find-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:2rem;align-items:start}
+  dl{display:grid;grid-template-columns:auto 1fr;gap:.6rem 1.2rem;margin:0}
+  dt{font-family:"Overpass",sans-serif;font-weight:800;color:var(--gold)}
+  dd{margin:0}
+  iframe{width:100%;height:320px;border:0;border-radius:14px}
+  footer{text-align:center;font-size:.85rem;padding:1.6rem 1rem;background:#161a14;color:#b9bdb0}
+
+  @media (max-width:760px){
+    .hero-grid,.find-grid{grid-template-columns:1fr}
+    .sign{transform:none}
+    .stay-card{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="preview" role="note">This is a free concept preview made by <strong>Brendan McBain</strong>. It is not the official website of Hillview Extended Stay.</div>
+
+<header>
+  <a class="logo" href="#">Hillview <span>Extended Stay</span></a>
+  <a class="tel" href="tel:+12087757829">208-775-7829</a>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-grid">
+    <div>
+      <h1 id="hero-title">A furnished room in American Falls, <em>for as long as you need it.</em></h1>
+      <p>Working a job in Power County, passing through on I-86, or between places? Hillview has clean, fully furnished rooms with weekly and monthly rates.</p>
+      <a class="btn" href="tel:+12087757829">Call about a room</a>
+      <a class="btn ghost" href="#find">Get directions</a>
+    </div>
+    <div class="sign" aria-label="Right off Interstate 86, Exit 40">
+      <span class="shield"><b>86</b></span>
+      <div class="exit">EXIT 40</div>
+      <div class="to">American Falls<br>Hillview Extended Stay</div>
+    </div>
+  </div>
+  <svg class="hills" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 70 C150 20 300 30 420 60 S700 100 860 50 1100 30 1200 55 V110 H0Z" fill="#c9cfb3"/>
+    <path d="M0 90 C200 60 380 80 560 85 S900 60 1200 80 V110 H0Z" fill="#7d8f6a"/>
+  </svg>
+</section>
+
+<section class="stay" aria-labelledby="stay-title">
+  <div class="wrap">
+    <h2 id="stay-title">How long are you staying?</h2>
+    <p class="lede">Rooms by the night are fine, but Hillview is built for longer stays.</p>
+    <div class="switch" role="group" aria-label="Length of stay">
+      <button type="button" data-k="night" aria-pressed="false">A night</button>
+      <button type="button" data-k="week" aria-pressed="true">A week</button>
+      <button type="button" data-k="month" aria-pressed="false">A month</button>
+    </div>
+    <div class="stay-card" aria-live="polite">
+      <div class="cal" id="cal" aria-hidden="true"></div>
+      <div>
+        <h3 id="stay-h"></h3>
+        <p id="stay-p"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="room-title">
+  <div class="wrap">
+    <h2 id="room-title">What's in the room</h2>
+    <p class="lede">Every room comes furnished, so you can bring a bag and settle in.</p>
+    <div class="room">
+      <div class="item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M6 9h12M9 5v2M9 12v3"/></svg>
+        <h3>Large fridge</h3><p>Room for a week of groceries.</p>
+      </div>
+      <div class="item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><rect x="5" y="8" width="10" height="8" rx="1"/><path d="M18 9v1M18 13v1"/></svg>
+        <h3>Microwave</h3><p>In every room.</p>
+      </div>
+      <div class="item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 11h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM8 7c0-1 1-1 1-2M12 7c0-1 1-1 1-2M16 7c0-1 1-1 1-2"/></svg>
+        <h3>Kitchenettes</h3><p>Many units have one. Ask when you call.</p>
+      </div>
+      <div class="item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg>
+        <h3>Free Wi-Fi</h3><p>Call home, stream, or get some work done.</p>
+      </div>
+      <div class="item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        <h3>TV</h3><p>For the evenings.</p>
+      </div>
+      <div class="item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="13" r="5"/><path d="M7 5h2"/></svg>
+        <h3>Laundry room</h3><p>On site, so longer stays stay easy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="find" id="find" aria-labelledby="find-title">
+  <div class="wrap find-grid">
+    <div>
+      <h2 id="find-title">Find us</h2>
+      <dl>
+        <dt>Address</dt><dd>2799 Lakeview Road<br>American Falls, ID 83211</dd>
+        <dt>Getting here</dt><dd>Next to I-86 at Exit 40</dd>
+        <dt>Phone</dt><dd><a href="tel:+12087757829">208-775-7829</a></dd>
+        <dt>Email</dt><dd><a href="mailto:hillviewextendedstay@gmail.com">hillviewextendedstay@gmail.com</a></dd>
+        <dt>Rates</dt><dd>Call for nightly, weekly and monthly rates.</dd>
+      </dl>
+    </div>
+    <iframe title="Map showing Hillview Extended Stay in American Falls" loading="lazy"
+      src="https://www.openstreetmap.org/export/embed.html?bbox=-112.8454%2C42.7839%2C-112.8134%2C42.7979&amp;layer=mapnik&amp;marker=42.790934%2C-112.8294487"></iframe>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>Hillview Extended Stay</strong> · 2799 Lakeview Road, American Falls, Idaho · <a href="tel:+12087757829">208-775-7829</a><br>
+  Concept preview by Brendan McBain. Not affiliated with or endorsed by Hillview Extended Stay.
+</footer>
+
+<script>
+  const copy = {
+    night: ["Just passing through", "Pull off at Exit 40, get a good night's sleep, and get back on the road in the morning.", 1],
+    week:  ["Here for a job", "A week's stay is what Hillview does best: a furnished room, a big fridge and a laundry room on site.", 7],
+    month: ["Settling in for a while", "Ask about monthly rates. Many rooms have a kitchenette, so it feels more like a small apartment.", 28]
+  };
+  const cal = document.getElementById('cal');
+  for (let i = 0; i < 28; i++) cal.appendChild(document.createElement('i'));
+  function show(k){
+    const [h, p, n] = copy[k];
+    document.getElementById('stay-h').textContent = h;
+    document.getElementById('stay-p').textContent = p;
+    [...cal.children].forEach((d, i) => d.classList.toggle('on', i < n));
+    document.querySelectorAll('.switch button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k));
+  }
+  document.querySelectorAll('.switch button').forEach(b => b.addEventListener('click', () => show(b.dataset.k)));
+  show('week');
+</script>
+</body>
+</html>

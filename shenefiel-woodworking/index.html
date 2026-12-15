@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Shenefiel Woodworking · Lee, New Hampshire</title>
+<meta name="description" content="Kevin Shenefiel, woodworker and carpenter in Lee, New Hampshire. Call 603-659-2883 to talk about your project.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pine:#2d4636;
+    --maple:#e6cfa8;
+    --walnut:#5a3e2b;
+    --paper:#faf8f4;
+    --shaving:#d9a86c;
+    --ink:#24211d;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Bitter",Georgia,serif;font-size:1.08rem;line-height:1.7;color:var(--ink);background:var(--paper)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--shaving);outline-offset:3px}
+  .preview{background:var(--ink);color:#e6e2dc;font-family:system-ui,sans-serif;font-size:.85rem;text-align:center;padding:.5rem 1rem}
+  .preview strong{color:#fff}
+
+  header{display:flex;justify-content:space-between;align-items:baseline;padding:1.4rem clamp(1rem,6vw,5rem)}
+  .logo{font-weight:800;font-size:1.3rem;text-decoration:none;color:var(--pine)}
+  header a.tel{text-decoration:none;border-bottom:2px solid var(--shaving)}
+
+  .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding:clamp(1.5rem,5vw,4rem) clamp(1rem,6vw,5rem) clamp(3rem,7vw,6rem)}
+  .hero h1{font-weight:800;font-size:clamp(2.6rem,6vw,5rem);line-height:1.02;margin:0 0 1.3rem;color:var(--pine)}
+  .hero p{font-size:1.25rem;max-width:34ch;margin:0 0 2rem}
+  .btn{display:inline-block;background:var(--pine);color:var(--paper);text-decoration:none;font-weight:600;padding:.9rem 1.5rem;border-radius:3px;margin:0 .6rem .6rem 0}
+  .btn.light{background:transparent;color:var(--pine);box-shadow:inset 0 0 0 2px var(--pine)}
+
+  .rings{width:100%;max-width:460px;justify-self:center}
+  .rings circle,.rings ellipse,.rings path.r{fill:none;stroke:var(--walnut);stroke-width:2}
+  @media (prefers-reduced-motion:no-preference){
+    .rings .r{stroke-dasharray:1200;stroke-dashoffset:1200;animation:grow 2.4s ease-out forwards}
+    .rings .r:nth-child(2){animation-delay:.15s}.rings .r:nth-child(3){animation-delay:.3s}
+    .rings .r:nth-child(4){animation-delay:.45s}.rings .r:nth-child(5){animation-delay:.6s}
+    .rings .r:nth-child(6){animation-delay:.75s}.rings .r:nth-child(7){animation-delay:.9s}
+    .rings .r:nth-child(8){animation-delay:1.05s}
+  }
+  @keyframes grow{to{stroke-dashoffset:0}}
+
+  section{padding:clamp(3.5rem,8vw,6rem) clamp(1rem,6vw,5rem)}
+  .wrap{max-width:1000px;margin:0 auto}
+  h2{font-weight:800;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.1;margin:0 0 1.2rem;color:var(--pine)}
+
+  .maker{background:var(--maple)}
+  .maker .wrap{display:grid;grid-template-columns:1fr 1.4fr;gap:3rem;align-items:start}
+  .maker p{max-width:58ch;margin-top:0}
+  .sig{font-style:italic;font-size:1.4rem;color:var(--walnut)}
+
+  .work .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;margin-top:2rem}
+  .work svg{width:100%;height:auto;display:block;margin-bottom:.8rem}
+  .work h3{font-size:1.25rem;margin:0 0 .3rem}
+  .work p{margin:0;font-size:1rem}
+
+  .talk{background:var(--pine);color:var(--paper)}
+  .talk .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+  .talk h2{color:var(--maple)}
+  .talk p{max-width:46ch}
+  form{display:grid;gap:1rem}
+  label{display:grid;gap:.3rem;font-weight:600;font-size:.95rem}
+  input,textarea{font:inherit;font-weight:400;padding:.75rem .9rem;border:0;border-radius:3px;background:var(--paper);color:var(--ink)}
+  textarea{min-height:140px;resize:vertical}
+  form button{font:inherit;font-weight:600;background:var(--shaving);color:var(--ink);border:0;padding:.9rem 1.4rem;border-radius:3px;cursor:pointer;justify-self:start}
+  .form-note{font-size:.9rem;opacity:.85;margin:0}
+
+  footer{background:var(--ink);color:#cfc9c0;text-align:center;font-size:.9rem;padding:2rem 1rem}
+  footer b{color:#fff}
+  @media (max-width:860px){
+    .hero,.maker .wrap,.talk .wrap{grid-template-columns:1fr}
+    .work .grid{grid-template-columns:1fr}
+    .rings{max-width:300px;order:-1}
+  }
+</style>
+</head>
+<body>
+<div class="preview" role="note">This is a free concept preview made by <strong>Brendan McBain</strong>. It is not the official website of Shenefiel Woodworking.</div>
+
+<header>
+  <a class="logo" href="#">Shenefiel Woodworking</a>
+  <a class="tel" href="tel:+16036592883">603-659-2883</a>
+</header>
+
+<main>
+<section class="hero" style="padding-top:clamp(1.5rem,5vw,4rem)" aria-labelledby="hero-title">
+  <div>
+    <h1 id="hero-title">Woodwork and carpentry in Lee, New Hampshire.</h1>
+    <p>Kevin Shenefiel is a woodworker and carpenter based in Lee. Tell him what you have in mind.</p>
+    <a class="btn" href="tel:+16036592883">Call Kevin</a>
+    <a class="btn light" href="#talk">Describe your project</a>
+  </div>
+  <svg class="rings" viewBox="0 0 400 400" role="img" aria-label="Illustration of the growth rings on the end of a log">
+    <path d="M200 40 C300 38 365 110 362 205 C358 300 290 362 198 360 C105 358 38 292 40 198 C42 110 105 42 200 40Z" fill="#e6cfa8" stroke="none"/>
+    <g>
+      <path class="r" d="M200 40 C300 38 365 110 362 205 C358 300 290 362 198 360 C105 358 38 292 40 198 C42 110 105 42 200 40Z"/>
+      <path class="r" d="M200 70 C285 68 336 125 334 205 C331 285 278 334 199 332 C120 330 68 280 70 200 C72 122 122 72 200 70Z"/>
+      <path class="r" d="M203 100 C270 98 306 145 304 206 C302 268 262 304 200 302 C138 300 100 262 100 202 C100 140 140 102 203 100Z"/>
+      <path class="r" d="M204 128 C255 127 279 162 277 207 C275 252 247 276 201 275 C155 274 128 247 128 204 C128 160 157 129 204 128Z"/>
+      <path class="r" d="M205 154 C240 153 254 177 253 208 C252 240 233 252 202 251 C170 250 153 234 153 205 C153 175 172 155 205 154Z"/>
+      <path class="r" d="M205 178 C224 178 231 191 230 208 C229 226 219 231 203 231 C186 231 177 222 177 206 C177 189 188 178 205 178Z"/>
+      <path class="r" d="M204 196 C211 196 214 201 214 207 C214 214 210 216 204 216 C197 216 194 212 194 206 C194 200 198 196 204 196Z"/>
+      <path class="r" d="M200 40 L205 206" stroke-width="1.5"/>
+    </g>
+  </svg>
+</section>
+
+<section class="maker" aria-labelledby="maker-title">
+  <div class="wrap">
+    <h2 id="maker-title">One woodworker, start to finish</h2>
+    <div>
+      <p>Shenefiel Woodworking is Kevin Shenefiel's own business, so when you call, you're talking to the woodworker himself.</p>
+      <p>Whether it's a built-in, a repair, a piece of furniture or carpentry around the house, a conversation is the best place to start.</p>
+    </div>
+  </div>
+</section>
+
+<section class="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <h2 id="work-title">Bring him your idea</h2>
+    <p>A few of the kinds of projects worth asking about.</p>
+    <div class="grid">
+      <div>
+        <svg viewBox="0 0 200 130" aria-hidden="true"><rect width="200" height="130" fill="#e6cfa8"/><rect x="40" y="20" width="120" height="100" fill="none" stroke="#5a3e2b" stroke-width="4"/><path d="M40 53h120M40 86h120" stroke="#5a3e2b" stroke-width="4"/><rect x="55" y="30" width="10" height="20" fill="#2d4636"/><rect x="68" y="34" width="8" height="16" fill="#d9a86c"/><rect x="120" y="64" width="22" height="18" fill="#2d4636"/></svg>
+        <h3>Built-ins</h3><p>Shelving, cabinets and nooks made to fit the room.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 200 130" aria-hidden="true"><rect width="200" height="130" fill="#e6cfa8"/><rect x="40" y="45" width="120" height="12" fill="#5a3e2b"/><rect x="50" y="57" width="10" height="55" fill="#5a3e2b"/><rect x="140" y="57" width="10" height="55" fill="#5a3e2b"/><path d="M60 80h80" stroke="#5a3e2b" stroke-width="5"/></svg>
+        <h3>Furniture</h3><p>Pieces built to your size and style.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 200 130" aria-hidden="true"><rect width="200" height="130" fill="#e6cfa8"/><path d="M30 105 L100 30 L170 105" fill="none" stroke="#5a3e2b" stroke-width="5"/><rect x="80" y="70" width="40" height="35" fill="none" stroke="#2d4636" stroke-width="4"/><path d="M140 40 l20 20" stroke="#d9a86c" stroke-width="6" stroke-linecap="round"/></svg>
+        <h3>Carpentry and repairs</h3><p>Trim, fixes and finish work around the house.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="talk" class="talk" aria-labelledby="talk-title">
+  <div class="wrap">
+    <div>
+      <h2 id="talk-title">Tell Kevin about your project</h2>
+      <p>Call <a href="tel:+16036592883">603-659-2883</a>, or write a few lines here. The form opens your email app with your message ready to send.</p>
+      <p>Based in Lee, New Hampshire.</p>
+    </div>
+    <form id="f">
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Your phone or email<input name="contact" required></label>
+      <label>What would you like made or fixed?<textarea name="msg" required></textarea></label>
+      <button type="submit">Write the email</button>
+      <p class="form-note">Nothing is sent until you press send in your own email app.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><b>Shenefiel Woodworking</b> · Lee, New Hampshire · <a href="tel:+16036592883">603-659-2883</a></p>
+  <p>Concept preview by Brendan McBain. Not affiliated with or endorsed by Shenefiel Woodworking.</p>
+</footer>
+
+<script>
+  document.getElementById("f").addEventListener("submit", e => {
+    e.preventDefault();
+    const d = new FormData(e.target);
+    const body = `${d.get("msg")}\n\nFrom: ${d.get("name")}\nReach me at: ${d.get("contact")}`;
+    location.href = "mailto:shenefiel.k@gmail.com?subject=" + encodeURIComponent("Woodworking project") + "&body=" + encodeURIComponent(body);
+  });
+</script>
+</body>
+</html>

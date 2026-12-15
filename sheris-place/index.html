@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sheri's Place · Springfield, Vermont</title>
+<meta name="description" content="Family-owned restaurant on Main Street in downtown Springfield, Vermont. Burgers, sandwiches, tacos, quesadillas and homemade salsa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#1f4d36;      /* Green Mountain green */
+    --green-deep:#143626;
+    --mustard:#f2b632;    /* diner mustard */
+    --ketchup:#c8322a;
+    --paper:#fffdf6;
+    --ink:#1b1b18;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Work Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:1.0625rem;line-height:1.55}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
+  .preview{background:#222;color:#eee;font-size:.85rem;text-align:center;padding:.5rem 1rem}
+  .preview strong{color:#fff}
+
+  header.top{display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,4vw,3rem);background:var(--green);color:var(--paper)}
+  .logo{font-family:"Bowlby One",sans-serif;font-size:1.35rem;letter-spacing:.01em;text-decoration:none}
+  .top nav a{margin-left:1.4rem;text-decoration:none;font-weight:500}
+  .top nav a:hover{text-decoration:underline;text-underline-offset:4px}
+  .call{background:var(--mustard);color:var(--ink);padding:.55rem 1rem;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}
+
+  /* hero: the 802 Burger, stacked like the real thing */
+  .hero{background:var(--green);color:var(--paper);padding:clamp(2.5rem,7vw,6rem) clamp(1rem,4vw,3rem) 0;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:end;overflow:hidden}
+  .hero h1{font-family:"Bowlby One",sans-serif;font-weight:400;font-size:clamp(3rem,9vw,7.5rem);line-height:.9;margin:0 0 1.2rem;color:var(--mustard)}
+  .hero p{font-size:1.25rem;max-width:30ch;margin:0 0 1.8rem}
+  .hero .actions{display:flex;gap:.8rem;flex-wrap:wrap;padding-bottom:clamp(2.5rem,6vw,5rem)}
+  .btn{display:inline-block;padding:.85rem 1.4rem;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--mustard)}
+  .btn.solid{background:var(--mustard);color:var(--ink)}
+  .btn.line{color:var(--mustard)}
+  .burger{width:100%;max-width:460px;justify-self:center;display:block}
+  @media (prefers-reduced-motion:no-preference){
+    .burger .layer{animation:drop .6s cubic-bezier(.3,1.4,.5,1) both}
+    .burger .l1{animation-delay:.05s}.burger .l2{animation-delay:.15s}.burger .l3{animation-delay:.25s}
+    .burger .l4{animation-delay:.35s}.burger .l5{animation-delay:.45s}.burger .l6{animation-delay:.55s}
+  }
+  @keyframes drop{from{transform:translateY(-120px);opacity:0}to{transform:none;opacity:1}}
+
+  .tag{background:var(--mustard);color:var(--ink);font-weight:700;text-align:center;padding:.9rem 1rem;font-size:1.05rem}
+
+  section{padding:clamp(3rem,7vw,5.5rem) clamp(1rem,4vw,3rem)}
+  .wrap{max-width:1080px;margin:0 auto}
+  h2{font-family:"Bowlby One",sans-serif;font-weight:400;font-size:clamp(2rem,4.5vw,3.2rem);line-height:1;margin:0 0 1.5rem;color:var(--green)}
+
+  /* menu board */
+  .board{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2.5rem 3rem}
+  .board h3{font-size:1.25rem;margin:0 0 .8rem;padding-bottom:.4rem;border-bottom:3px solid var(--ketchup);display:inline-block}
+  .board ul{list-style:none;margin:0;padding:0}
+  .board li{padding:.55rem 0;border-bottom:1px dashed #cfc8b5}
+  .board li b{display:block}
+  .board li span{color:#5b574c;font-size:.95rem}
+  .note{margin-top:2rem;color:#5b574c;font-size:.95rem;max-width:60ch}
+
+  .story{background:var(--green-deep);color:var(--paper)}
+  .story .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+  .story h2{color:var(--mustard)}
+  .story p{max-width:52ch}
+  .quote{font-size:1.5rem;line-height:1.35;border-left:6px solid var(--mustard);padding-left:1.25rem;margin:0}
+  .quote small{display:block;font-size:.9rem;margin-top:.8rem;opacity:.8}
+
+  .visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+  .card{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:1.6rem;box-shadow:8px 8px 0 var(--mustard)}
+  .card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.6rem 1.2rem}
+  .card dt{font-weight:700}
+  .card dd{margin:0}
+  .map{border:3px solid var(--ink);border-radius:18px;overflow:hidden;min-height:300px}
+  .map iframe{width:100%;height:100%;min-height:300px;border:0;display:block}
+
+  footer{background:var(--ink);color:#ccc;padding:2rem clamp(1rem,4vw,3rem);font-size:.9rem;text-align:center}
+  footer b{color:#fff}
+
+  @media (max-width:820px){
+    .hero,.story .wrap,.visit .wrap{grid-template-columns:1fr}
+    .top nav{display:none}
+    .burger{max-width:320px}
+  }
+</style>
+</head>
+<body>
+<div class="preview" role="note">This is a free concept preview made by <strong>Brendan McBain</strong>. It is not the official website of Sheri's Place.</div>
+
+<header class="top">
+  <a class="logo" href="#">Sheri's Place</a>
+  <nav aria-label="Main">
+    <a href="#menu">Menu</a><a href="#about">About</a><a href="#visit">Visit</a>
+  </nav>
+  <a class="call" href="tel:+18028854240">802-885-4240</a>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div>
+    <h1 id="hero-title">Dinner on Main Street.</h1>
+    <p>A family-owned spot in downtown Springfield for burgers, sandwiches, tacos and chips with homemade salsa.</p>
+    <div class="actions">
+      <a class="btn solid" href="tel:+18028854240">Call to order</a>
+      <a class="btn line" href="#menu">See what's cooking</a>
+    </div>
+  </div>
+  <svg class="burger" viewBox="0 0 400 360" role="img" aria-label="Illustration of a stacked burger">
+    <g class="layer l6"><path d="M60 300 Q200 350 340 300 L330 320 Q200 360 70 320Z" fill="#e9a94a"/></g>
+    <g class="layer l5"><rect x="50" y="265" width="300" height="38" rx="19" fill="#5a2e1a"/></g>
+    <g class="layer l4"><path d="M45 262 L355 262 L330 282 L305 266 L280 284 L255 266 L230 284 L205 266 L180 284 L155 266 L130 284 L105 266 L80 284Z" fill="#f2b632"/></g>
+    <g class="layer l3"><path d="M40 245 Q70 228 100 245 T160 245 T220 245 T280 245 T360 245 L360 258 L40 258Z" fill="#5fa34a"/></g>
+    <g class="layer l2"><ellipse cx="200" cy="232" rx="150" ry="14" fill="#c8322a"/><path d="M110 224c40 10 140 10 180 0" stroke="#8b4a1c" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+    <g class="layer l1"><path d="M55 222 Q60 90 200 85 Q340 90 345 222Z" fill="#e9a94a"/>
+      <g fill="#fff6dc"><ellipse cx="150" cy="130" rx="7" ry="4"/><ellipse cx="210" cy="115" rx="7" ry="4"/><ellipse cx="260" cy="140" rx="7" ry="4"/><ellipse cx="185" cy="160" rx="7" ry="4"/><ellipse cx="120" cy="170" rx="7" ry="4"/><ellipse cx="290" cy="180" rx="7" ry="4"/></g>
+    </g>
+  </svg>
+</section>
+
+<div class="tag">Try the 802 Burger, made with Vermont maple syrup.</div>
+
+<section id="menu" aria-labelledby="menu-title">
+  <div class="wrap">
+    <h2 id="menu-title">What's on the board</h2>
+    <div class="board">
+      <div>
+        <h3>Burgers &amp; sandwiches</h3>
+        <ul>
+          <li><b>The 802 Burger</b><span>Our Vermont burger, with real maple syrup</span></li>
+          <li><b>Burgers</b><span>More burger options on the menu</span></li>
+          <li><b>Sandwiches</b><span>A range of sandwiches, ask about today's</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>South of the border</h3>
+        <ul>
+          <li><b>Tacos</b><span>Made to order</span></li>
+          <li><b>Quesadillas</b><span>A dinner favorite</span></li>
+          <li><b>Rice &amp; beans</b><span>A regulars' favorite</span></li>
+          <li><b>Chips &amp; homemade salsa</b><span>The salsa is made in house</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Menu items change, so call <a href="tel:+18028854240">802-885-4240</a> to ask about tonight's lineup and prices. Everything is available to take out.</p>
+  </div>
+</section>
+
+<section id="about" class="story" aria-labelledby="about-title">
+  <div class="wrap">
+    <div>
+      <h2 id="about-title">Family-owned, right downtown</h2>
+      <p>Sheri's Place is a family-run restaurant at 30 Main Street, in the heart of downtown Springfield. It's the kind of place where the cooking is done by people who know the town, and where a good burger and a plate of rice and beans are taken seriously.</p>
+    </div>
+    <p class="quote">Burgers, sandwiches, tacos and quesadillas, all made to order on Main Street.<small>Call 802-885-4240 to order ahead</small></p>
+  </div>
+</section>
+
+<section id="visit" class="visit" aria-labelledby="visit-title">
+  <div class="wrap">
+    <div>
+      <h2 id="visit-title">Come by</h2>
+      <div class="card">
+        <dl>
+          <dt>Where</dt><dd>30 Main Street<br>Springfield, VT 05156</dd>
+          <dt>Phone</dt><dd><a href="tel:+18028854240">802-885-4240</a></dd>
+          <dt>Hours</dt><dd>Dinner, about 5 to 8 PM on open nights. Days change by season, so please call before you come.</dd>
+          <dt>Take out</dt><dd>Yes, call your order in.</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="map">
+      <iframe title="Map to Sheri's Place" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-72.4881%2C43.2958%2C-72.4751%2C43.3018&amp;layer=mapnik&amp;marker=43.2988%2C-72.4816"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><b>Sheri's Place</b> · 30 Main Street, Springfield, Vermont · <a href="tel:+18028854240">802-885-4240</a></p>
+  <p>Concept preview by Brendan McBain. Not affiliated with or endorsed by Sheri's Place.</p>
+</footer>
+</body>
+</html>

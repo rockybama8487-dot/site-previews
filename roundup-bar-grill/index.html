@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Roundup Bar &amp; Grill · White River, South Dakota</title>
+<meta name="description" content="Breakfast, lunch and dinner, plus a full bar, in White River, South Dakota. Open from 7 in the morning every day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=Archivo+Narrow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --rust:#a5462a;
+    --rust-dk:#6e2c19;
+    --sand:#f3e5c8;
+    --hay:#e3b84f;
+    --denim:#2d4459;
+    --ink:#2a1d14;
+    --cream:#fbf5e8;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Archivo Narrow",system-ui,sans-serif;font-size:1.12rem;line-height:1.6;color:var(--ink);background:var(--cream)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--hay);outline-offset:3px}
+  h1,h2,.logo,.meal-now b{font-family:"Rye",Georgia,serif;font-weight:400}
+  .preview{background:var(--ink);color:#e8dccb;font-size:.85rem;text-align:center;padding:.5rem 1rem}
+  .preview strong{color:#fff}
+
+  header{display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,5vw,4rem);background:var(--rust-dk);color:var(--sand)}
+  .logo{font-size:1.35rem;text-decoration:none}
+  .tel{font-weight:700;text-decoration:none;color:var(--hay)}
+
+  .hero{position:relative;background:var(--rust);color:var(--sand);text-align:center;padding:4.5rem clamp(1rem,5vw,4rem) 6rem;overflow:hidden}
+  .hero::before,.hero::after{content:"★ ★ ★";display:block;letter-spacing:1.4em;color:var(--hay);font-size:1rem}
+  .hero::after{margin-top:1.6rem}
+  .hero h1{font-size:clamp(2.8rem,8vw,6rem);line-height:1;margin:1.2rem 0 .6rem;text-shadow:3px 3px 0 var(--rust-dk)}
+  .hero .sub{font:700 1.2rem "Archivo Narrow",sans-serif;letter-spacing:.3em;text-transform:uppercase;margin:0 0 1.6rem}
+  .hero p{max-width:34rem;margin:0 auto 2rem;font-size:1.2rem}
+  .btn{display:inline-block;font-weight:700;text-transform:uppercase;letter-spacing:.08em;text-decoration:none;padding:.85rem 1.5rem;background:var(--hay);color:var(--ink);border-radius:3px;margin:.3rem}
+  .btn.ghost{background:transparent;color:var(--sand);box-shadow:inset 0 0 0 2px var(--sand)}
+  .rope{position:absolute;left:0;right:0;bottom:0;width:100%;height:70px}
+
+  section{padding:4.5rem clamp(1rem,5vw,4rem)}
+  .wrap{max-width:1080px;margin:0 auto}
+  h2{font-size:clamp(2rem,4.5vw,3rem);margin:0 0 .5rem;color:var(--rust-dk);line-height:1.1}
+  .lede{max-width:40rem;margin:0 0 2rem}
+
+  /* meal clock */
+  .meals{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .meal{background:#fff;border:3px solid var(--sand);border-radius:10px;padding:1.6rem;text-align:center;position:relative;transition:border-color .3s,transform .3s}
+  .meal svg{width:64px;height:64px}
+  .meal h3{font:700 1.5rem "Archivo Narrow",sans-serif;text-transform:uppercase;letter-spacing:.1em;margin:.5rem 0 .2rem}
+  .meal p{margin:0;color:#6b5a4a}
+  .meal.now{border-color:var(--rust);transform:translateY(-6px)}
+  .meal.now::before{content:"Serving now";position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--rust);color:#fff;font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.15rem .7rem;border-radius:3px}
+  .meal-now{text-align:center;margin-top:2rem;font-size:1.2rem}
+  .meal-now b{color:var(--rust)}
+
+  .bar{background:var(--denim);color:#e9eef3}
+  .bar h2{color:var(--hay)}
+  .bar-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+  .bar ul{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+  .bar li{display:flex;gap:.8rem;align-items:center;font-size:1.15rem}
+  .bar li span{font-size:1.5rem}
+  .seat{width:100%;height:auto}
+
+  .find{background:var(--sand)}
+  .find-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:2.5rem;align-items:start}
+  .hours{list-style:none;padding:0;margin:.8rem 0 1rem;display:grid;gap:.3rem;max-width:320px}
+  .hours li{display:flex;justify-content:space-between;background:#fff;border-radius:6px;padding:.4rem .9rem}
+  .hours li.today{outline:3px solid var(--rust);font-weight:700}
+  iframe{width:100%;height:320px;border:0;border-radius:10px}
+  footer{text-align:center;font-size:.9rem;padding:1.6rem 1rem;background:var(--rust-dk);color:#f0dfcc}
+
+  @media (max-width:800px){
+    .meals,.bar-grid,.find-grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="preview" role="note">This is a free concept preview made by <strong>Brendan McBain</strong>. It is not the official website of the Roundup Bar &amp; Grill.</div>
+
+<header>
+  <a class="logo" href="#">The Roundup</a>
+  <a class="tel" href="tel:+16052593374">605-259-3374</a>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <h1 id="hero-title">Roundup Bar &amp; Grill</h1>
+  <p class="sub">White River · South Dakota</p>
+  <p>Breakfast at 7, lunch at noon, supper and a cold one after the day's work. A small-town bar and grill, open every day.</p>
+  <a class="btn" href="tel:+16052593374">Call the Roundup</a>
+  <a class="btn ghost" href="#find">Hours &amp; directions</a>
+  <svg class="rope" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 70 V40 Q150 10 300 38 T600 38 T900 38 T1200 38 V70Z" fill="#fbf5e8"/>
+    <path d="M0 40 Q150 10 300 38 T600 38 T900 38 T1200 38" fill="none" stroke="#e3b84f" stroke-width="5" stroke-dasharray="14 6"/>
+  </svg>
+</section>
+
+<section aria-labelledby="meals-title">
+  <div class="wrap">
+    <h2 id="meals-title">Three square meals</h2>
+    <p class="lede">The kitchen serves breakfast, lunch and dinner, so whenever you roll into town, there's something on the grill.</p>
+    <div class="meals">
+      <div class="meal" data-m="breakfast">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="34" r="22" fill="#fff" stroke="#a5462a" stroke-width="3"/><circle cx="32" cy="34" r="9" fill="#e3b84f"/><path d="M14 12 q4 -6 8 0 M28 8 q4 -6 8 0 M42 12 q4 -6 8 0" stroke="#a5462a" stroke-width="2" fill="none"/></svg>
+        <h3>Breakfast</h3><p>Start the day right, from 7 am.</p>
+      </div>
+      <div class="meal" data-m="lunch">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 30 Q10 14 32 14 Q54 14 54 30Z" fill="#e3b84f"/><rect x="8" y="32" width="48" height="7" rx="3" fill="#6e2c19"/><rect x="10" y="40" width="44" height="4" fill="#5a8f3e"/><path d="M10 46 H54 Q54 54 32 54 Q10 54 10 46Z" fill="#e3b84f"/></svg>
+        <h3>Lunch</h3><p>A hot meal in the middle of the day.</p>
+      </div>
+      <div class="meal" data-m="dinner">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="38" rx="26" ry="16" fill="#fff" stroke="#a5462a" stroke-width="3"/><ellipse cx="28" cy="36" rx="12" ry="8" fill="#6e2c19"/><path d="M48 14 V30 M44 14 V22 M52 14 V22 M44 22 H52" stroke="#2a1d14" stroke-width="2.5"/></svg>
+        <h3>Dinner</h3><p>Sit down and stay a while.</p>
+      </div>
+    </div>
+    <p class="meal-now" id="meal-now" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="bar" aria-labelledby="bar-title">
+  <div class="wrap bar-grid">
+    <div>
+      <h2 id="bar-title">Pull up a stool</h2>
+      <ul>
+        <li><span aria-hidden="true">🍺</span>A full bar</li>
+        <li><span aria-hidden="true">🪑</span>Seating inside</li>
+        <li><span aria-hidden="true">☀️</span>Seating outside when the weather's good</li>
+        <li><span aria-hidden="true">📣</span>Events and specials posted on Facebook</li>
+      </ul>
+    </div>
+    <svg class="seat" viewBox="0 0 400 220" aria-hidden="true">
+      <rect x="20" y="70" width="360" height="22" rx="4" fill="#6e2c19"/>
+      <rect x="40" y="92" width="320" height="110" fill="#8a4a2c"/>
+      <g fill="#e3b84f"><rect x="70" y="40" width="20" height="30" rx="3"/><rect x="160" y="34" width="22" height="36" rx="3"/><rect x="290" y="42" width="18" height="28" rx="3"/></g>
+      <g fill="#fbf5e8" opacity=".85"><rect x="70" y="40" width="20" height="6"/><rect x="160" y="34" width="22" height="7"/><rect x="290" y="42" width="18" height="6"/></g>
+      <g stroke="#2a1d14" stroke-width="6"><path d="M100 200 V150 M140 200 V150"/><path d="M240 200 V150 M280 200 V150"/></g>
+      <ellipse cx="120" cy="148" rx="32" ry="9" fill="#a5462a"/><ellipse cx="260" cy="148" rx="32" ry="9" fill="#a5462a"/>
+    </svg>
+  </div>
+</section>
+
+<section class="find" id="find" aria-labelledby="find-title">
+  <div class="wrap find-grid">
+    <div>
+      <h2 id="find-title">Find the Roundup</h2>
+      <p style="margin:0">White River, SD 57579<br><a href="tel:+16052593374"><strong>605-259-3374</strong></a> · <a href="mailto:roundupbargrill@gmail.com">roundupbargrill@gmail.com</a></p>
+      <ul class="hours" id="hours" aria-label="Opening hours">
+        <li data-d="0"><span>Sunday</span><span>7 am – 10 pm</span></li>
+        <li data-d="1"><span>Monday</span><span>7 am – 10 pm</span></li>
+        <li data-d="2"><span>Tuesday</span><span>7 am – 10 pm</span></li>
+        <li data-d="3"><span>Wednesday</span><span>7 am – 10 pm</span></li>
+        <li data-d="4"><span>Thursday</span><span>7 am – 10 pm</span></li>
+        <li data-d="5"><span>Friday</span><span>7 am – midnight</span></li>
+        <li data-d="6"><span>Saturday</span><span>7 am – midnight</span></li>
+      </ul>
+      <p style="font-size:.9rem;margin:0">Hours from the Travel South Dakota listing. Call to confirm.</p>
+    </div>
+    <iframe title="Map showing the Roundup Bar and Grill in White River" loading="lazy"
+      src="https://www.openstreetmap.org/export/embed.html?bbox=-100.7576%2C43.5613%2C-100.7416%2C43.5693&amp;layer=mapnik&amp;marker=43.5653775%2C-100.7496253"></iframe>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>Roundup Bar &amp; Grill</strong> · White River, South Dakota · <a href="tel:+16052593374">605-259-3374</a><br>
+  Concept preview by Brendan McBain. Not affiliated with or endorsed by the Roundup Bar &amp; Grill.
+</footer>
+
+<script>
+  // shortcut: meal windows are a rough guess (the listing gives no kitchen times); adjust once the owner says
+  const now = new Date(new Date().toLocaleString('en-US', {timeZone: 'America/Chicago'})), h = now.getHours(), day = now.getDay();  // White River runs on Central time
+  const close = (day === 5 || day === 6) ? 24 : 22;
+  const meal = h < 7 || h >= close ? null : h < 11 ? 'breakfast' : h < 16 ? 'lunch' : 'dinner';
+  document.querySelectorAll('.meal').forEach(m => m.classList.toggle('now', m.dataset.m === meal));
+  document.getElementById('meal-now').innerHTML = meal
+    ? `Right now in White River, it's <b>${meal} time</b>. Come on in.`
+    : `We're closed right now. Doors open at <b>7 am</b>.`;
+  document.querySelector(`#hours li[data-d="${day}"]`).classList.add('today');
+</script>
+</body>
+</html>

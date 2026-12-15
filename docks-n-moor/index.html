@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Docks-N-Moor · Florence, Wisconsin</title>
+<meta name="description" content="Docks, boat lifts and landscaping from a family business on US Highway 2 in Florence, Wisconsin, since 1999.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;700&family=Karla:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{--lake:#0f3b4c;--deep:#0a2733;--pine:#2f5d46;--sand:#f4efe4;--board:#b5824f;--sun:#f2b544;--ink:#13232b}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Karla,system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.6}
+  a{color:inherit}
+  .preview{background:#111;color:#eee;font-size:.8rem;text-align:center;padding:.45rem 1rem}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 1.5rem}
+  header{background:var(--deep);color:#fff}
+  .bar{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.5rem}
+  .logo{font-family:'Zilla Slab',serif;font-weight:700;font-size:1.45rem;letter-spacing:.5px;text-decoration:none}
+  .logo span{color:var(--sun)}
+  .bar a.tel{font-weight:800;color:var(--sun);text-decoration:none}
+  .hero{background:linear-gradient(#0a2733 0%,#13475a 60%,#1b5a6e 100%);color:#fff;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:2rem;align-items:center;padding:3.5rem 0 0}
+  h1{font-family:'Zilla Slab',serif;font-size:clamp(2.4rem,5vw,3.9rem);line-height:1.05;margin:0 0 1rem}
+  h1 em{font-style:normal;color:var(--sun)}
+  .hero p{font-size:1.1rem;max-width:34rem;color:#d8e7ec}
+  .btns{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.6rem 0 3rem}
+  .btn{display:inline-block;padding:.85rem 1.3rem;border-radius:6px;font-weight:800;text-decoration:none;border:2px solid var(--sun)}
+  .btn.solid{background:var(--sun);color:var(--deep)}
+  .btn.ghost{color:#fff}
+  .btn:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  .scene{width:100%;height:auto;display:block;align-self:end}
+  .wave{animation:drift 6s ease-in-out infinite alternate}
+  .wave.b{animation-duration:8s}
+  .boat{animation:bob 3.2s ease-in-out infinite}
+  .lift{animation:lift 7s ease-in-out infinite}
+  @keyframes drift{to{transform:translateX(-30px)}}
+  @keyframes bob{50%{transform:translateY(4px) rotate(.6deg)}}
+  @keyframes lift{0%,20%{transform:translateY(10px)}45%,75%{transform:translateY(-18px)}100%{transform:translateY(10px)}}
+  @media (prefers-reduced-motion:reduce){.wave,.boat,.lift{animation:none}}
+  section{padding:4.5rem 0}
+  h2{font-family:'Zilla Slab',serif;font-size:clamp(1.8rem,3.4vw,2.5rem);margin:0 0 .5rem;color:var(--lake)}
+  .lede{max-width:40rem;margin:0 0 2rem}
+  .tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+  .tabs button{font:inherit;font-weight:800;padding:.7rem 1.2rem;border-radius:999px;border:2px solid var(--lake);background:#fff;color:var(--lake);cursor:pointer}
+  .tabs button[aria-selected="true"]{background:var(--lake);color:#fff}
+  .panel{display:grid;grid-template-columns:220px 1fr;gap:2rem;align-items:center;background:#fff;border-radius:14px;padding:2rem;box-shadow:0 10px 30px rgba(15,59,76,.12)}
+  .panel svg{width:100%;height:auto}
+  .panel h3{font-family:'Zilla Slab',serif;font-size:1.6rem;margin:0 0 .4rem;color:var(--lake)}
+  .panel .ask{margin-top:1rem;font-weight:600}
+  .panel .ask a{color:var(--pine)}
+  .story{background:var(--pine);color:#eef5ef}
+  .story h2{color:#fff}
+  .timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2rem;list-style:none;padding:0}
+  .timeline li{border-top:4px solid var(--sun);padding-top:1rem}
+  .timeline b{display:block;font-family:'Zilla Slab',serif;font-size:2rem;color:var(--sun);line-height:1}
+  .find-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:2.5rem;align-items:start}
+  dl{display:grid;grid-template-columns:110px 1fr;gap:.6rem 1rem;margin:1.4rem 0 0}
+  dt{font-weight:800;color:var(--lake)}
+  dd{margin:0;overflow-wrap:anywhere}
+  small{color:#5b6a70}
+  iframe{width:100%;height:360px;border:0;border-radius:14px}
+  footer{background:var(--deep);color:#b8cbd2;text-align:center;font-size:.9rem;padding:2rem 1.5rem}
+  footer strong{color:#fff}
+  @media (max-width:820px){
+    .hero-grid,.find-grid,.panel{grid-template-columns:1fr}
+    .panel svg{max-width:200px}
+    .timeline{grid-template-columns:1fr}
+    .btns{margin-bottom:1rem}
+  }
+</style>
+</head>
+<body>
+<div class="preview" role="note">This is a free concept preview made by <strong>Brendan McBain</strong>. It is not the official website of Docks-N-Moor.</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">Docks<span>-N-</span>Moor</a>
+    <a class="tel" href="tel:+17156964300">715-696-4300</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="hero-title" style="padding:0">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 id="hero-title">Get your boat <em>off the shore</em> and onto the lake.</h1>
+      <p>Docks and boat lifts, sold and installed, plus landscaping for the rest of the property. A family business on US Highway 2 in Florence since 1999.</p>
+      <div class="btns">
+        <a class="btn solid" href="tel:+17156964300">Call 715-696-4300</a>
+        <a class="btn ghost" href="#work">What we do</a>
+      </div>
+    </div>
+    <svg class="scene" viewBox="0 0 520 330" role="img" aria-label="Drawing of a dock on a lake with a boat rising on a lift">
+      <circle cx="420" cy="70" r="34" fill="#f2b544" opacity=".9"/>
+      <path d="M0 170 L60 110 L95 140 L150 80 L210 150 L260 105 L320 160 L380 120 L440 165 L520 125 L520 190 L0 190Z" fill="#1d4a3a"/>
+      <path d="M0 185 L40 150 L80 175 L130 140 L180 180 L520 175 L520 200 L0 200Z" fill="#2f5d46"/>
+      <rect x="0" y="196" width="520" height="134" fill="#15607a"/>
+      <g class="wave"><path d="M-40 230 q20-8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" stroke="#5fa8bf" stroke-width="3" fill="none" opacity=".6"/></g>
+      <g class="wave b"><path d="M-40 290 q20-8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" stroke="#5fa8bf" stroke-width="3" fill="none" opacity=".45"/></g>
+      <!-- dock -->
+      <g>
+        <rect x="20" y="214" width="300" height="14" fill="#b5824f"/>
+        <g stroke="#8a5d33" stroke-width="2">
+          <path d="M45 214v14M70 214v14M95 214v14M120 214v14M145 214v14M170 214v14M195 214v14M220 214v14M245 214v14M270 214v14M295 214v14"/>
+        </g>
+        <path d="M40 228v60M150 228v60M260 228v60M310 228v60" stroke="#6e4a2a" stroke-width="7"/>
+      </g>
+      <!-- lift frame -->
+      <path d="M340 150v140M470 150v140M340 150h130" stroke="#c9d3d6" stroke-width="6" fill="none"/>
+      <g class="lift">
+        <path d="M350 238h110" stroke="#c9d3d6" stroke-width="5"/>
+        <g class="boat">
+          <path d="M345 222 h130 l-18 22 h-100z" fill="#f4efe4"/>
+          <path d="M360 222 l14-20 h50 l10 20z" fill="#e8e1d2"/>
+          <path d="M378 206 h30 l6 12 h-42z" fill="#13475a"/>
+          <path d="M345 222 h130" stroke="#c0392b" stroke-width="4"/>
+        </g>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section id="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <h2 id="work-title">What are you working on?</h2>
+    <p class="lede">Pick one and we'll point you the right way.</p>
+    <div class="tabs" role="tablist" aria-label="Services">
+      <button role="tab" id="t-docks" aria-controls="p" aria-selected="true" data-k="docks">Docks</button>
+      <button role="tab" id="t-lifts" aria-controls="p" aria-selected="false" data-k="lifts">Boat lifts</button>
+      <button role="tab" id="t-land" aria-controls="p" aria-selected="false" data-k="land">Landscaping</button>
+    </div>
+    <div class="panel" id="p" role="tabpanel" aria-live="polite">
+      <svg id="p-art" viewBox="0 0 200 140" aria-hidden="true"></svg>
+      <div>
+        <h3 id="p-title"></h3>
+        <p id="p-text"></p>
+        <p class="ask">Call <a href="tel:+17156964300">715-696-4300</a> or email <a href="mailto:docksnmor@borderlandnet.net">docksnmor@borderlandnet.net</a> to talk it over.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story" aria-labelledby="story-title">
+  <div class="wrap">
+    <h2 id="story-title">Same family, same stretch of Highway 2</h2>
+    <p class="lede">Docks-N-Moor started out installing docks and lifts. These days it does landscaping too, so one crew can take care of the shoreline and the yard behind it.</p>
+    <ol class="timeline">
+      <li><b>1999</b>Tom and Kathi Krans start Docks-N-Moor in Florence.</li>
+      <li><b>2019</b>Their son Anthony Krans and Andy Anderson take over the business.</li>
+      <li><b>Today</b>Docks, boat lifts and landscaping, sold and installed.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="find" aria-labelledby="find-title">
+  <div class="wrap find-grid">
+    <div>
+      <h2 id="find-title">Stop by the office</h2>
+      <dl>
+        <dt>Address</dt><dd>763 US Highway 2<br>Florence, Wisconsin</dd>
+        <dt>Phone</dt><dd><a href="tel:+17156964300">715-696-4300</a></dd>
+        <dt>Email</dt><dd><a href="mailto:docksnmor@borderlandnet.net">docksnmor@borderlandnet.net</a></dd>
+        <dt>Office hours</dt><dd>Mon–Sat 8:30 am – 1:30 pm<br>and by appointment<br><small>From a March 2026 newspaper story; call to confirm.</small></dd>
+      </dl>
+    </div>
+    <iframe title="Map showing Docks-N-Moor in Florence, Wisconsin" loading="lazy"
+      src="https://www.openstreetmap.org/export/embed.html?bbox=-88.1052%2C45.8696%2C-88.0812%2C45.8816&amp;layer=mapnik&amp;marker=45.8756217%2C-88.0932505"></iframe>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>Docks-N-Moor</strong> · 763 US Highway 2, Florence, Wisconsin · <a href="tel:+17156964300">715-696-4300</a><br>
+  Concept preview by Brendan McBain. Not affiliated with or endorsed by Docks-N-Moor.
+</footer>
+
+<script>
+  const water = '<rect x="0" y="95" width="200" height="45" fill="#15607a"/><path d="M0 108 q12-5 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0" stroke="#5fa8bf" stroke-width="2" fill="none"/>';
+  const info = {
+    docks: {
+      title: 'Docks',
+      text: 'A dock you can count on every summer, sold and installed for your shoreline. Tell us about your lake frontage and how you use it, and we can talk through what fits.',
+      art: water + '<rect x="10" y="84" width="150" height="10" fill="#b5824f"/><path d="M30 94v40M90 94v40M150 94v40" stroke="#6e4a2a" stroke-width="5"/><path d="M35 84v10M60 84v10M85 84v10M110 84v10M135 84v10" stroke="#8a5d33" stroke-width="2"/>'
+    },
+    lifts: {
+      title: 'Boat lifts',
+      text: 'Keep the boat up out of the water when you are not using it. Boat lifts are sold and installed, so you are not left wrestling with one on your own.',
+      art: water + '<path d="M40 40v95M160 40v95M40 40h120" stroke="#9fb1b6" stroke-width="5" fill="none"/><path d="M48 80h104" stroke="#9fb1b6" stroke-width="4"/><path d="M45 64h110l-14 16h-82z" fill="#f4efe4"/><path d="M45 64h110" stroke="#c0392b" stroke-width="3"/><path d="M70 64l10-14h34l8 14z" fill="#13475a"/>'
+    },
+    land: {
+      title: 'Landscaping',
+      text: 'The newer side of the business: landscaping for the property around the water, from the same people who handle your dock.',
+      art: '<rect x="0" y="100" width="200" height="40" fill="#3f7a52"/><path d="M40 100l18-55 18 55z" fill="#2f5d46"/><path d="M150 100l14-42 14 42z" fill="#1d4a3a"/><path d="M52 100v-6M162 100v-6" stroke="#6e4a2a" stroke-width="4"/><ellipse cx="105" cy="104" rx="26" ry="8" fill="#8a6a4a"/><circle cx="95" cy="96" r="9" fill="#5b9a62"/><circle cx="112" cy="94" r="11" fill="#4c8a55"/><circle cx="20" cy="30" r="12" fill="#f2b544"/>'
+    }
+  };
+  const tabs = document.querySelectorAll('[role=tab]');
+  function show(k){
+    const d = info[k];
+    document.getElementById('p-title').textContent = d.title;
+    document.getElementById('p-text').textContent = d.text;
+    document.getElementById('p-art').innerHTML = d.art;
+    tabs.forEach(t => {
+      const on = t.dataset.k === k;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      if (on) document.getElementById('p').setAttribute('aria-labelledby', t.id);
+    });
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => show(t.dataset.k));
+    t.addEventListener('keydown', e => {
+      const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!step) return;
+      const n = tabs[(i + step + tabs.length) % tabs.length];
+      n.focus(); show(n.dataset.k);
+    });
+  });
+  show('docks');
+</script>
+</body>
+</html>

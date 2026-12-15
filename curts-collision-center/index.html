@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Curt's Collision Center · Auto body repair in Grinnell, Iowa</title>
+<meta name="description" content="Collision repair, painting and dent repair on West Street in Grinnell, Iowa, since 1993. Serving Grinnell and Newton.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --char:#1d2126;
+    --steel:#2c333b;
+    --line:#3d4650;
+    --yellow:#ffc72c;    /* shop-floor safety yellow */
+    --paint:#c0392b;     /* fresh paint red */
+    --light:#eef1f4;
+    --muted:#a9b3bd;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Barlow",system-ui,sans-serif;font-size:1.06rem;line-height:1.65;color:var(--char);background:var(--light)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+  h1,h2,h3,.logo,.btn,.num{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.02em}
+  .preview{background:#000;color:#ccc;font-size:.85rem;text-align:center;padding:.5rem 1rem}
+  .preview strong{color:#fff}
+
+  header{display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,5vw,4rem);background:var(--char);color:#fff;border-bottom:6px solid var(--yellow)}
+  .logo{font-weight:800;font-size:1.6rem;text-decoration:none}
+  .logo span{color:var(--yellow)}
+  .tel{font-weight:600;text-decoration:none;color:var(--yellow)}
+
+  .hero{background:var(--char);color:#fff;padding:3.5rem clamp(1rem,5vw,4rem) 4rem}
+  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;max-width:1150px;margin:0 auto}
+  .hero h1{font-size:clamp(2.8rem,6vw,4.8rem);line-height:.95;margin:0 0 1rem;font-weight:800}
+  .hero h1 span{color:var(--yellow)}
+  .hero p{color:var(--muted);max-width:32rem;margin:0 0 1.8rem;font-size:1.12rem}
+  .btn{display:inline-block;font-weight:800;font-size:1.15rem;text-decoration:none;padding:.8rem 1.5rem;background:var(--yellow);color:var(--char);margin:0 .5rem .6rem 0;clip-path:polygon(0 0,100% 0,96% 100%,0 100%)}
+  .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff;clip-path:none}
+
+  /* before / after */
+  .ba{position:relative;background:var(--steel);border:1px solid var(--line);padding:1rem 1rem .4rem;border-radius:6px}
+  .ba-stage{position:relative;aspect-ratio:2/1;overflow:hidden}
+  .ba-stage svg{position:absolute;inset:0;width:100%;height:100%}
+  .ba-stage .after{clip-path:inset(0 0 0 var(--cut,50%))}
+  .ba-line{position:absolute;top:0;bottom:0;left:var(--cut,50%);width:3px;background:var(--yellow);pointer-events:none}
+  .ba-tags{display:flex;justify-content:space-between;font:800 .95rem "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--muted);margin-top:.4rem}
+  .ba input{width:100%;accent-color:var(--yellow);margin:.6rem 0 .2rem}
+
+  .since{display:grid;grid-template-columns:repeat(3,1fr);background:var(--yellow);text-align:center}
+  .since div{padding:1.4rem 1rem;border-right:2px solid rgba(0,0,0,.12)}
+  .since div:last-child{border-right:0}
+  .num{display:block;font-size:2.4rem;font-weight:800;line-height:1}
+
+  section{padding:4.5rem clamp(1rem,5vw,4rem)}
+  .wrap{max-width:1100px;margin:0 auto}
+  h2{font-size:clamp(2.2rem,4.5vw,3.2rem);margin:0 0 .4rem;font-weight:800;line-height:1}
+  .lede{max-width:42rem;margin:0 0 2.2rem;color:#4a535c}
+
+  .shop{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+  .tool{background:#fff;border-top:6px solid var(--char);padding:1.4rem;box-shadow:0 2px 0 #d5dbe1}
+  .tool svg{width:44px;height:44px}
+  .tool h3{margin:.6rem 0 .2rem;font-size:1.45rem;font-weight:800}
+  .tool p{margin:0;color:#4a535c}
+
+  /* after an accident */
+  .steps-sec{background:var(--steel);color:#fff}
+  .steps-sec .lede{color:var(--muted)}
+  .steps{display:grid;grid-template-columns:240px 1fr;gap:2rem;align-items:start}
+  .tabs{display:grid;gap:.4rem}
+  .tabs button{text-align:left;font:800 1.15rem "Barlow Condensed",sans-serif;text-transform:uppercase;background:var(--char);color:var(--muted);border:1px solid var(--line);padding:.8rem 1rem;cursor:pointer}
+  .tabs button[aria-selected="true"]{background:var(--yellow);color:var(--char);border-color:var(--yellow)}
+  .panel{background:var(--char);border:1px solid var(--line);padding:1.8rem;min-height:190px}
+  .panel h3{margin:0 0 .5rem;font-size:1.8rem;color:var(--yellow)}
+  .panel p{margin:0;color:#dde2e7}
+
+  .find-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:2.5rem;align-items:start}
+  dl{display:grid;grid-template-columns:auto 1fr;gap:.6rem 1.3rem;margin:0}
+  dt{font:800 1.05rem "Barlow Condensed",sans-serif;text-transform:uppercase;color:#6a737c}
+  dd{margin:0}
+  iframe{width:100%;height:320px;border:0;border-radius:4px}
+  footer{text-align:center;font-size:.85rem;padding:1.6rem 1rem;background:#000;color:#9aa4ad}
+
+  @media (max-width:820px){
+    .hero-grid,.find-grid,.steps{grid-template-columns:1fr}
+    .since{grid-template-columns:1fr}
+    .since div{border-right:0;border-bottom:2px solid rgba(0,0,0,.12)}
+  }
+</style>
+</head>
+<body>
+<div class="preview" role="note">This is a free concept preview made by <strong>Brendan McBain</strong>. It is not the official website of Curt's Collision Center.</div>
+
+<header>
+  <a class="logo" href="#">Curt's <span>Collision</span></a>
+  <a class="tel" href="tel:+16412360323">641-236-0323</a>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-grid">
+    <div>
+      <h1 id="hero-title">Bent, dented, scraped? <span>We'll put it right.</span></h1>
+      <p>Collision repair, painting and dent work on West Street in Grinnell since 1993, for drivers from Grinnell to Newton.</p>
+      <a class="btn" href="tel:+16412360323">Call for an estimate</a>
+      <a class="btn ghost" href="#accident">Just had an accident?</a>
+    </div>
+    <div class="ba">
+      <div class="ba-stage" id="stage">
+        <svg viewBox="0 0 400 200" aria-hidden="true">
+          <!-- before: dented, scraped -->
+          <rect width="400" height="200" fill="#2c333b"/>
+          <path d="M40 140 L60 95 Q70 78 95 75 L150 70 Q175 45 215 45 L265 48 Q290 52 310 75 L355 85 Q368 90 368 110 L368 140Z" fill="#8a96a3"/>
+          <path d="M175 60 L210 55 L215 85 L170 88Z M225 55 L262 58 L290 80 L230 85Z" fill="#1d2126"/>
+          <path d="M300 92 Q318 112 335 96 Q345 118 330 136 L300 132 Q290 118 300 92Z" fill="#6c7782"/>
+          <path d="M304 100 l20 6 M300 112 l26 3 M306 124 l18 -2" stroke="#d8dde2" stroke-width="2"/>
+          <path d="M120 100 l40 8 M118 108 l30 6" stroke="#c9d0d6" stroke-width="2"/>
+          <circle cx="105" cy="142" r="24" fill="#1d2126"/><circle cx="105" cy="142" r="10" fill="#555f69"/>
+          <circle cx="300" cy="142" r="24" fill="#1d2126"/><circle cx="300" cy="142" r="10" fill="#555f69"/>
+        </svg>
+        <svg class="after" viewBox="0 0 400 200" aria-hidden="true">
+          <!-- after: smooth fresh paint -->
+          <rect width="400" height="200" fill="#2c333b"/>
+          <path d="M40 140 L60 95 Q70 78 95 75 L150 70 Q175 45 215 45 L265 48 Q290 52 310 75 L355 85 Q368 90 368 110 L368 140Z" fill="#c0392b"/>
+          <path d="M60 100 Q200 90 360 100" stroke="#e8705f" stroke-width="3" fill="none" opacity=".7"/>
+          <path d="M175 60 L210 55 L215 85 L170 88Z M225 55 L262 58 L290 80 L230 85Z" fill="#1d2126"/>
+          <circle cx="105" cy="142" r="24" fill="#1d2126"/><circle cx="105" cy="142" r="10" fill="#555f69"/>
+          <circle cx="300" cy="142" r="24" fill="#1d2126"/><circle cx="300" cy="142" r="10" fill="#555f69"/>
+        </svg>
+        <div class="ba-line"></div>
+      </div>
+      <label class="sr" for="cut" style="position:absolute;left:-9999px">Slide to compare before and after</label>
+      <input id="cut" type="range" min="0" max="100" value="50">
+      <div class="ba-tags"><span>Before</span><span>Slide</span><span>After</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="since">
+  <div><span class="num">1993</span>in business since</div>
+  <div><span class="num">Grinnell</span>and Newton drivers</div>
+  <div><span class="num">Mon–Fri</span>7:30 am – 5:30 pm</div>
+</div>
+
+<section aria-labelledby="shop-title">
+  <div class="wrap">
+    <h2 id="shop-title">What's in the shop</h2>
+    <p class="lede">The right equipment is the difference between "fixed" and "you'd never know it happened."</p>
+    <div class="shop">
+      <div class="tool">
+        <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18" fill="none" stroke="#1d2126" stroke-width="3"/><circle cx="22" cy="22" r="3" fill="#c0392b"/><path d="M22 4 V12 M22 32 V40 M4 22 H12 M32 22 H40" stroke="#1d2126" stroke-width="3"/></svg>
+        <h3>Laser measuring</h3><p>A computerized laser measuring system checks the frame is back where it should be.</p>
+      </div>
+      <div class="tool">
+        <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="6" width="32" height="32" fill="none" stroke="#1d2126" stroke-width="3"/><path d="M12 14 V30 M22 14 V30 M32 14 V30" stroke="#ffc72c" stroke-width="3"/><path d="M14 34 l-2 4 M24 34 l-2 4 M34 34 l-2 4" stroke="#1d2126" stroke-width="2"/></svg>
+        <h3>Down-draft paint booth</h3><p>A Garmat down-draft booth keeps dust off the fresh paint.</p>
+      </div>
+      <div class="tool">
+        <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 34 L28 14 L34 20 L14 40Z" fill="#c0392b"/><path d="M28 14 L32 6 L40 10 L34 20" fill="none" stroke="#1d2126" stroke-width="3" stroke-linejoin="round"/></svg>
+        <h3>BASF paint</h3><p>BASF paint for a finish that matches the rest of your car.</p>
+      </div>
+      <div class="tool">
+        <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M4 28 Q22 14 40 28" fill="none" stroke="#1d2126" stroke-width="3"/><path d="M22 6 V18 M16 12 L22 18 L28 12" fill="none" stroke="#ffc72c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Dent repair</h3><p>From parking-lot dings to full collision work.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="steps-sec" id="accident" aria-labelledby="acc-title">
+  <div class="wrap">
+    <h2 id="acc-title">Just had an accident?</h2>
+    <p class="lede">Take a breath. Here's what to do next.</p>
+    <div class="steps">
+      <div class="tabs" role="tablist" aria-label="Steps after an accident"></div>
+      <div class="panel" role="tabpanel" id="panel" aria-live="polite"><h3 id="p-h"></h3><p id="p-p"></p></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="find-title">
+  <div class="wrap find-grid">
+    <div>
+      <h2 id="find-title">Find the shop</h2>
+      <dl>
+        <dt>Address</dt><dd>521 West Street<br>Grinnell, IA 50112</dd>
+        <dt>Phone</dt><dd><a href="tel:+16412360323">641-236-0323</a></dd>
+        <dt>Email</dt><dd><a href="mailto:curtscollision@gmail.com">curtscollision@gmail.com</a></dd>
+        <dt>Hours</dt><dd>Monday to Friday, 7:30 am to 5:30 pm</dd>
+      </dl>
+    </div>
+    <iframe title="Map showing Curt's Collision Center in Grinnell" loading="lazy"
+      src="https://www.openstreetmap.org/export/embed.html?bbox=-92.7358%2C41.7341%2C-92.7198%2C41.7421&amp;layer=mapnik&amp;marker=41.7381498%2C-92.7278366"></iframe>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>Curt's Collision Center</strong> · 521 West Street, Grinnell, Iowa · <a href="tel:+16412360323">641-236-0323</a><br>
+  Concept preview by Brendan McBain. Not affiliated with or endorsed by Curt's Collision Center.
+</footer>
+
+<script>
+  // before/after slider
+  const cut = document.getElementById('cut'), stage = document.getElementById('stage');
+  cut.addEventListener('input', () => stage.style.setProperty('--cut', cut.value + '%'));
+
+  // accident steps
+  const steps = [
+    ["Stay safe", "Move out of traffic if you can, turn on your hazards, and check that everyone is OK. Call 911 if anyone is hurt."],
+    ["Write it down", "Swap names, phone numbers, insurance and plate numbers with the other driver. Take photos of both cars and the scene."],
+    ["Call your insurer", "Report the claim and ask what they need from you. You can choose which body shop fixes your car."],
+    ["Call Curt's", "Call 641-236-0323 or bring the car by West Street for an estimate, and we'll take it from there."]
+  ];
+  const tabs = document.querySelector('.tabs');
+  steps.forEach(([h], i) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.role = 'tab'; b.textContent = `${i + 1}. ${h}`;
+    b.addEventListener('click', () => show(i));
+    tabs.appendChild(b);
+  });
+  function show(i){
+    document.getElementById('p-h').textContent = steps[i][0];
+    document.getElementById('p-p').textContent = steps[i][1];
+    [...tabs.children].forEach((b, j) => b.setAttribute('aria-selected', i === j));
+  }
+  show(0);
+</script>
+</body>
+</html>

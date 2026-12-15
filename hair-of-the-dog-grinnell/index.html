@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hair of the Dog · Pet grooming in Grinnell, Iowa</title>
+<meta name="description" content="Full-service grooming, a do-it-yourself dog wash and healthy pet food on 4th Avenue in Grinnell, Iowa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chewy&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sky:#cfe8f5;
+    --blue:#2563a6;
+    --bubble:#ffffff;
+    --tan:#f4d9a6;
+    --coral:#ef6b57;
+    --ink:#1f2d3a;
+    --cream:#fffaf2;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Nunito",system-ui,sans-serif;font-size:1.06rem;line-height:1.65;color:var(--ink);background:var(--cream)}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+  h1,h2,.logo{font-family:"Chewy",cursive;font-weight:400;letter-spacing:.01em}
+  .preview{background:var(--ink);color:#dfe6ee;font-size:.85rem;text-align:center;padding:.5rem 1rem}
+  .preview strong{color:#fff}
+
+  header{display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,5vw,4rem);background:var(--sky)}
+  .logo{font-size:1.8rem;color:var(--blue);text-decoration:none}
+  .tel{font-weight:900;text-decoration:none;background:var(--coral);color:#fff;padding:.5rem 1rem;border-radius:999px}
+
+  .hero{background:var(--sky);padding:2.5rem clamp(1rem,5vw,4rem) 0;position:relative;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:end;max-width:1120px;margin:0 auto}
+  .hero h1{font-size:clamp(2.8rem,6vw,4.6rem);line-height:1;margin:0 0 1rem;color:var(--blue)}
+  .hero p{margin:0 0 1.6rem;max-width:32rem;font-size:1.12rem}
+  .btn{display:inline-block;font-weight:900;text-decoration:none;padding:.85rem 1.5rem;border-radius:999px;background:var(--blue);color:#fff;margin:0 .5rem 2.5rem 0}
+  .btn.ghost{background:#fff;color:var(--blue)}
+  .tub{width:100%;max-width:420px;height:auto;display:block;margin:0 auto}
+  .bubbles circle{animation:rise 4s ease-in infinite;transform-box:fill-box}
+  .bubbles circle:nth-child(2){animation-delay:1s}.bubbles circle:nth-child(3){animation-delay:2s}.bubbles circle:nth-child(4){animation-delay:3s}
+  @keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translateY(-120px);opacity:0}}
+  .suds{display:block;width:100%;height:60px;margin-top:-1px}
+
+  section{padding:4rem clamp(1rem,5vw,4rem)}
+  .wrap{max-width:1080px;margin:0 auto}
+  h2{font-size:clamp(2.2rem,4.5vw,3.2rem);margin:0 0 .4rem;color:var(--blue);line-height:1.05}
+  .lede{max-width:40rem;margin:0 0 2rem}
+
+  /* chooser */
+  .choose{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.5rem}
+  .choose button{font:900 1rem "Nunito",sans-serif;border:3px solid var(--blue);background:#fff;color:var(--blue);padding:.75rem 1.3rem;border-radius:16px;cursor:pointer}
+  .choose button[aria-pressed="true"]{background:var(--blue);color:#fff}
+  .answer{background:#fff;border-radius:22px;padding:1.6rem 1.8rem;max-width:720px;box-shadow:0 8px 0 var(--tan);border:3px solid var(--tan)}
+  .answer h3{margin:0 0 .3rem;font-size:1.4rem}
+  .answer p{margin:0}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .card{background:#fff;border-radius:22px;padding:1.5rem;border:3px solid var(--sky)}
+  .card svg{width:56px;height:56px}
+  .card h3{margin:.6rem 0 .3rem;font-size:1.25rem}
+  .card p{margin:0}
+
+  .visit{background:var(--tan)}
+  .visit-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:2rem;align-items:start}
+  .hours{list-style:none;padding:0;margin:.8rem 0 1.2rem;display:grid;gap:.3rem;max-width:300px}
+  .hours li{display:flex;justify-content:space-between;background:#fff;border-radius:10px;padding:.45rem .9rem}
+  .hours li.today{outline:3px solid var(--coral);font-weight:900}
+  .hours li.closed{color:#8a7a62}
+  iframe{width:100%;height:320px;border:0;border-radius:22px}
+  footer{text-align:center;font-size:.85rem;padding:1.6rem 1rem;background:var(--ink);color:#c5cfda}
+
+  @media (max-width:780px){
+    .hero-grid,.visit-grid{grid-template-columns:1fr}
+    .cards{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){.bubbles circle{animation:none}}
+</style>
+</head>
+<body>
+<div class="preview" role="note">This is a free concept preview made by <strong>Brendan McBain</strong>. It is not the official website of Hair of the Dog.</div>
+
+<header>
+  <a class="logo" href="#">Hair of the Dog</a>
+  <a class="tel" href="tel:+16412606375">641-260-6375</a>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title" style="padding-bottom:0">
+  <div class="hero-grid">
+    <div>
+      <h1 id="hero-title">Clean dogs. Happy dogs. Right here in Grinnell.</h1>
+      <p>Full-service grooming, a do-it-yourself dog wash, and healthy pet food, all in one little shop on 4th Avenue.</p>
+      <a class="btn" href="tel:+16412606375">Call to book a groom</a>
+      <a class="btn ghost" href="#visit">Hours &amp; directions</a>
+    </div>
+    <svg class="tub" viewBox="0 0 400 300" aria-hidden="true">
+      <g class="bubbles" fill="#fff" stroke="#9cc6e3" stroke-width="2">
+        <circle cx="110" cy="150" r="12"/><circle cx="300" cy="140" r="9"/><circle cx="250" cy="160" r="14"/><circle cx="160" cy="165" r="8"/>
+      </g>
+      <!-- dog -->
+      <ellipse cx="200" cy="160" rx="70" ry="58" fill="#f4d9a6"/>
+      <ellipse cx="140" cy="150" rx="22" ry="40" fill="#c98f52" transform="rotate(20 140 150)"/>
+      <ellipse cx="260" cy="150" rx="22" ry="40" fill="#c98f52" transform="rotate(-20 260 150)"/>
+      <circle cx="178" cy="150" r="7" fill="#1f2d3a"/><circle cx="222" cy="150" r="7" fill="#1f2d3a"/>
+      <circle cx="180" cy="148" r="2" fill="#fff"/><circle cx="224" cy="148" r="2" fill="#fff"/>
+      <ellipse cx="200" cy="176" rx="12" ry="9" fill="#1f2d3a"/>
+      <path d="M190 192 q10 10 20 0" stroke="#1f2d3a" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <!-- suds on head -->
+      <g fill="#fff"><circle cx="175" cy="108" r="16"/><circle cx="200" cy="100" r="20"/><circle cx="226" cy="108" r="16"/><circle cx="212" cy="92" r="11"/></g>
+      <!-- tub -->
+      <path d="M40 200 H360 L340 280 Q338 292 324 292 H76 Q62 292 60 280Z" fill="#2563a6"/>
+      <rect x="30" y="192" width="340" height="18" rx="9" fill="#3c7cc0"/>
+      <g fill="#fff"><circle cx="80" cy="196" r="14"/><circle cx="110" cy="190" r="16"/><circle cx="290" cy="190" r="16"/><circle cx="322" cy="196" r="13"/><circle cx="140" cy="196" r="10"/><circle cx="260" cy="197" r="11"/></g>
+    </svg>
+  </div>
+  <svg class="suds" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 Q50 0 100 30 T200 30 T300 30 T400 30 T500 30 T600 30 T700 30 T800 30 T900 30 T1000 30 T1100 30 T1200 30 V60 H0Z" fill="#fffaf2"/></svg>
+</section>
+
+<section aria-labelledby="pick-title">
+  <div class="wrap">
+    <h2 id="pick-title">What does your dog need today?</h2>
+    <p class="lede">Pick one and we'll point you the right way.</p>
+    <div class="choose" role="group" aria-label="Choose a service">
+      <button type="button" data-k="groom" aria-pressed="true">A full groom</button>
+      <button type="button" data-k="diy" aria-pressed="false">A quick bath, I'll do it</button>
+      <button type="button" data-k="food" aria-pressed="false">Better food</button>
+    </div>
+    <div class="answer" aria-live="polite"><h3 id="ans-h"></h3><p id="ans-p"></p></div>
+  </div>
+</section>
+
+<section style="padding-top:0" aria-labelledby="what-title">
+  <div class="wrap">
+    <h2 id="what-title">Everything under one roof</h2>
+    <div class="cards">
+      <div class="card">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="18" cy="38" r="9" fill="none" stroke="#2563a6" stroke-width="4"/><circle cx="38" cy="38" r="9" fill="none" stroke="#2563a6" stroke-width="4"/><path d="M24 31 L44 8 M32 31 L12 8" stroke="#ef6b57" stroke-width="4" stroke-linecap="round"/></svg>
+        <h3>Full-service grooming</h3><p>Leave it to the groomers: bath, trim and tidy-up.</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M8 28 H48 L44 46 H12Z" fill="#cfe8f5" stroke="#2563a6" stroke-width="4" stroke-linejoin="round"/><circle cx="20" cy="20" r="5" fill="#fff" stroke="#2563a6" stroke-width="2"/><circle cx="32" cy="14" r="6" fill="#fff" stroke="#2563a6" stroke-width="2"/></svg>
+        <h3>DIY dog wash</h3><p>Wash your own dog here and leave the mess behind.</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M14 10 H42 L46 48 H10Z" fill="#f4d9a6" stroke="#2563a6" stroke-width="4" stroke-linejoin="round"/><path d="M28 24 c-5-6-12 0-6 6 l6 6 6-6 c6-6-1-12-6-6Z" fill="#ef6b57"/></svg>
+        <h3>Healthy pet food</h3><p>A boutique shelf of healthier foods to take home.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-title">
+  <div class="wrap visit-grid">
+    <div>
+      <h2 id="visit-title">Come say hi</h2>
+      <p style="margin:0">805 4th Avenue, Grinnell, IA 50112<br><a href="tel:+16412606375"><strong>641-260-6375</strong></a> · <a href="mailto:hairofthedog.grinnell@gmail.com">hairofthedog.grinnell@gmail.com</a></p>
+      <ul class="hours" id="hours" aria-label="Opening hours">
+        <li data-d="0" class="closed"><span>Sunday</span><span>Closed</span></li>
+        <li data-d="1" class="closed"><span>Monday</span><span>Closed</span></li>
+        <li data-d="2"><span>Tuesday</span><span>9 – 5</span></li>
+        <li data-d="3"><span>Wednesday</span><span>9 – 5</span></li>
+        <li data-d="4"><span>Thursday</span><span>9 – 5</span></li>
+        <li data-d="5"><span>Friday</span><span>9 – 5</span></li>
+        <li data-d="6"><span>Saturday</span><span>9 – 2</span></li>
+      </ul>
+      <p style="font-size:.9rem;margin:0">Hours from public listings. Call to confirm before you come.</p>
+    </div>
+    <iframe title="Map showing Hair of the Dog in Grinnell" loading="lazy"
+      src="https://www.openstreetmap.org/export/embed.html?bbox=-92.7334%2C41.7394%2C-92.7174%2C41.7474&amp;layer=mapnik&amp;marker=41.7434102%2C-92.7254223"></iframe>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>Hair of the Dog</strong> · 805 4th Avenue, Grinnell, Iowa · <a href="tel:+16412606375">641-260-6375</a><br>
+  Concept preview by Brendan McBain. Not affiliated with or endorsed by Hair of the Dog.
+</footer>
+
+<script>
+  const ans = {
+    groom: ["Book a full groom", "Give us a call at 641-260-6375 to set up a time. Tell us your dog's breed and size so we can plan the right groom."],
+    diy:   ["Use the DIY wash", "Bring your dog in and wash them yourself, without the wet dog in your own bathroom. Call ahead to check when the wash is open."],
+    food:  ["Pick up healthy food", "Stop by during open hours and browse the food shelf. Ask the staff what might suit your dog."]
+  };
+  function pick(k){
+    document.getElementById('ans-h').textContent = ans[k][0];
+    document.getElementById('ans-p').textContent = ans[k][1];
+    document.querySelectorAll('.choose button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k));
+  }
+  document.querySelectorAll('.choose button').forEach(b => b.addEventListener('click', () => pick(b.dataset.k)));
+  pick('groom');
+  const today = new Date().getDay();
+  document.querySelector(`#hours li[data-d="${today}"]`).classList.add('today');
+</script>
+</body>
+</html>
